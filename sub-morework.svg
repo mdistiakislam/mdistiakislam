@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#9333ea"/>
+  </linearGradient></defs>
+  <rect x="8" y="12" width="1184" height="86" rx="18" fill="#000" opacity="0.4"/>
+  <rect x="0" y="4" width="1200" height="86" rx="18" fill="url(#g)"/>
+  <rect x="0" y="4" width="200" height="86" rx="18" fill="#fff" opacity="0.22">
+    <animate attributeName="x" values="-220;1200" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="40" y="48" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#ffffff">More From My Work</text>
+  <text x="40" y="76" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" opacity="0.92">10 more projects  •  All linked</text>
+  <text x="1160" y="62" font-family="Arial, sans-serif" font-size="18" text-anchor="end" fill="#ffffff" opacity="0.9">Click a project</text>
+</svg>

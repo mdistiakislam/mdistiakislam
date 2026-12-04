@@ -1,4 +1,4 @@
-<img src="header.svg" alt="Md Istiak Islam" width="100%" />
+<a href="#"><img src="header.svg" alt="Md Istiak Islam" width="100%" /></a>
 
 <p align="center">
   <a href="https://github.com/mdistiakislam">
@@ -16,11 +16,11 @@
 
 ---
 
-<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
+<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
 ---
 
-<a href="https://github.com/mdistiakislam"><img src="section-about.svg" alt="About Me" width="100%" /></a>
+<a href="#"><img src="section-about.svg" alt="About Me" width="100%" /></a>
 
 I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, Bangladesh**, working at **JBDIT**.
 
@@ -35,13 +35,13 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 
 ---
 
-<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
+<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
-<a href="https://github.com/mdistiakislam"><img src="section-tech.svg" alt="Tech Stack" width="100%" /></a>
+<a href="#"><img src="section-tech.svg" alt="Tech Stack" width="100%" /></a>
 
 My 19 public repositories are built mainly with **HTML, TypeScript and JavaScript** — 12 repos in HTML, 5 in TypeScript and 1 in JavaScript. I build fast, practical web tools that work without a manual.
 
-<a href="https://github.com/mdistiakislam"><img src="sub-languages.svg" alt="Languages and Markup" width="100%" /></a>
+<a href="#"><img src="sub-languages.svg" alt="Languages and Markup" width="100%" /></a>
 
 | Skill | Level | What I use it for |
 | --- | --- | --- |
@@ -55,7 +55,7 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 
-<a href="https://github.com/mdistiakislam"><img src="sub-tools.svg" alt="Tools and Platforms" width="100%" /></a>
+<a href="#"><img src="sub-tools.svg" alt="Tools and Platforms" width="100%" /></a>
 
 | Tool | What I use it for |
 | --- | --- |
@@ -72,7 +72,7 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Blogger](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)
 
-<a href="https://github.com/mdistiakislam"><img src="sub-itops.svg" alt="IT and Operations" width="100%" /></a>
+<a href="#"><img src="sub-itops.svg" alt="IT and Operations" width="100%" /></a>
 
 | Skill | Where I use it |
 | --- | --- |
@@ -84,13 +84,13 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
+<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
-<a href="https://github.com/mdistiakislam"><img src="section-stats.svg" alt="GitHub Stats" width="100%" /></a>
+<a href="#"><img src="section-stats.svg" alt="GitHub Stats" width="100%" /></a>
 
-<a href="https://github.com/mdistiakislam"><img src="stats-3d.svg" alt="GitHub Analytics - 185 contributions, 19 repos" width="100%" /></a>
+<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 185 contributions, 19 repos" width="100%" /></a>
 
-<a href="https://github.com/mdistiakislam"><img src="activity.svg" alt="Contribution Activity - 185 total contributions" width="100%" /></a>
+<a href="#"><img src="activity.svg" alt="Contribution Activity - 185 total contributions" width="100%" /></a>
 
 | Stat | Value |
 | --- | --- |
@@ -100,7 +100,11 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 | **Public Repositories** | **19** |
 | **Followers / Following** | **1 / 1** |
 
-#### Most Used Languages
+<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
+
+---
+
+<a href="#"><img src="sub-mostused.svg" alt="Most Used Languages" width="100%" /></a>
 
 ![HTML](https://img.shields.io/badge/HTML-12_repos-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5_repos-007ACC?style=flat-square&logo=typescript&logoColor=white)
@@ -108,9 +112,9 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
+<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
-<a href="https://github.com/mdistiakislam"><img src="section-projects.svg" alt="Featured Projects" width="100%" /></a>
+<a href="#"><img src="section-projects.svg" alt="Featured Projects" width="100%" /></a>
 
 <table>
   <tr>
@@ -127,7 +131,11 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
   </tr>
 </table>
 
-#### More from my work
+<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
+
+---
+
+<a href="#"><img src="sub-morework.svg" alt="More From My Work" width="100%" /></a>
 
 | Project | What it is |
 | --- | --- |
@@ -144,9 +152,9 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
+<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
-<a href="https://github.com/mdistiakislam"><img src="section-working.svg" alt="What I'm Working On" width="100%" /></a>
+<a href="#"><img src="section-working.svg" alt="What I'm Working On" width="100%" /></a>
 
 <table>
   <tr>
@@ -161,9 +169,9 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
+<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
-<a href="https://github.com/mdistiakislam"><img src="section-connect.svg" alt="Connect With Me" width="100%" /></a>
+<a href="#"><img src="section-connect.svg" alt="Connect With Me" width="100%" /></a>
 
 <p align="center">
   <a href="https://istiakislam.pro.bd/"><img src="https://img.shields.io/badge/Website-istiakislam.pro.bd-2563EB?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
@@ -174,14 +182,14 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
+<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
-<a href="https://github.com/mdistiakislam"><img src="section-quote.svg" alt="Dev Quote" width="100%" /></a>
+<a href="#"><img src="section-quote.svg" alt="Dev Quote" width="100%" /></a>
 
 > "First, solve the problem. Then, write the code." — John Johnson
 
 ---
 
-<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
+<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
-<img src="footer.svg" alt="Bangladesh - trees, National Martyrs Memorial, flag and sun" width="100%" />
+<a href="#"><img src="footer.svg" alt="Bangladesh - trees, National Martyrs Memorial, flag and sun" width="100%" /></a>
