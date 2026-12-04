@@ -80,6 +80,10 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ### 📊 GitHub Stats
 
+<img src="stats-3d.svg" alt="GitHub Analytics - 180 contributions, 19 repos" width="100%" />
+
+<img src="activity.svg" alt="Contribution Activity - 180 total contributions" width="100%" />
+
 | | |
 | --- | --- |
 | **Total Contributions** | **180** (Mar 24 - Present) |

@@ -9,6 +9,9 @@
   </defs>
   <rect width="1200" height="320" fill="#ffffff"/>
   <rect x="0" y="0" width="1200" height="8" fill="url(#hbar)"/>
+  <rect x="0" y="0" width="200" height="8" fill="#ffffff" opacity="0.35">
+    <animate attributeName="x" values="-200;1200" dur="4s" repeatCount="indefinite"/>
+  </rect>
   <rect x="0" y="300" width="1200" height="8" fill="#166534"/>
   <rect x="270" y="35" width="660" height="190" rx="22" fill="#14532d"/>
   <rect x="270" y="35" width="660" height="190" rx="22" fill="none" stroke="#16a34a" stroke-width="3"/>
@@ -18,6 +21,7 @@
     <text x="600" y="190" font-family="monospace" font-size="21" text-anchor="middle" fill="#ffffff">&lt;/&gt;  MDII  •  Rajshahi, Bangladesh</text>
   </g>
   <g fill="#14532d">
+    <animateTransform attributeName="transform" type="translate" values="0 0; 18 0; 0 0" dur="6s" repeatCount="indefinite"/>
     <path d="M120 60 q6 -8 12 0 q-6 4 -12 0"/>
     <path d="M1050 50 q6 -8 12 0 q-6 4 -12 0"/>
     <path d="M1080 80 q6 -8 12 0 q-6 4 -12 0"/>
