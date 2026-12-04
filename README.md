@@ -16,7 +16,7 @@
 
 ---
 
-<img src="section-about.svg" alt="About Me" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="section-about.svg" alt="About Me" width="100%" /></a>
 
 I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, Bangladesh**, working at **JBDIT**.
 
@@ -31,11 +31,13 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 
 ---
 
-<img src="divider.svg" alt="" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
 
-<img src="section-tech.svg" alt="Tech Stack" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="section-tech.svg" alt="Tech Stack" width="100%" /></a>
 
 My 19 public repositories are built mainly with **HTML, TypeScript and JavaScript** — 12 repos in HTML, 5 in TypeScript and 1 in JavaScript. I build fast, practical web tools that work without a manual.
+
+<a href="https://github.com/mdistiakislam"><img src="sub-languages.svg" alt="Languages and Markup" width="100%" /></a>
 
 #### Languages & Markup
 
@@ -50,6 +52,8 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+
+<a href="https://github.com/mdistiakislam"><img src="sub-tools.svg" alt="Tools and Platforms" width="100%" /></a>
 
 #### Tools & Platforms
 
@@ -68,6 +72,8 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Blogger](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)
 
+<a href="https://github.com/mdistiakislam"><img src="sub-itops.svg" alt="IT and Operations" width="100%" /></a>
+
 #### IT & Operations — my day job
 
 | Skill | Where I use it |
@@ -80,17 +86,17 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-<img src="divider.svg" alt="" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
 
-<img src="section-stats.svg" alt="GitHub Stats" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="section-stats.svg" alt="GitHub Stats" width="100%" /></a>
 
-<img src="stats-3d.svg" alt="GitHub Analytics - 180 contributions, 19 repos" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="stats-3d.svg" alt="GitHub Analytics - 185 contributions, 19 repos" width="100%" /></a>
 
-<img src="activity.svg" alt="Contribution Activity - 180 total contributions" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="activity.svg" alt="Contribution Activity - 185 total contributions" width="100%" /></a>
 
 | | |
 | --- | --- |
-| **Total Contributions** | **180** (Mar 24 - Present) |
+| **Total Contributions** | **185** (Nov 30, 2025 - Dec 4, 2026) — 40 active days, best day 20 on Apr 11 |
 | **Current Streak** | **1 day** (Dec 4) |
 | **Longest Streak** | **4 days** |
 | **Public Repositories** | **19** |
@@ -108,11 +114,15 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-<img src="divider.svg" alt="" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
 
-<img src="section-projects.svg" alt="Featured Projects" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="section-projects.svg" alt="Featured Projects" width="100%" /></a>
 
-<img src="projects-3d.svg" alt="Featured Projects - Fast-Cv, ATS-CV-Builder-Pro, Qr-Generator-Pro, Fast-Talk, FocusFlow, Education-Management-Software" width="100%" />
+| | |
+| --- | --- |
+| <a href="https://github.com/mdistiakislam/Fast-Cv"><img src="project-fastcv.svg" alt="Fast-Cv" width="100%" /></a> | <a href="https://github.com/mdistiakislam/ATS-CV-Builder-Pro"><img src="project-ats.svg" alt="ATS-CV-Builder-Pro" width="100%" /></a> |
+| <a href="https://github.com/mdistiakislam/Qr-Generator-Pro"><img src="project-qr.svg" alt="Qr-Generator-Pro" width="100%" /></a> | <a href="https://github.com/mdistiakislam/Fast-Talk"><img src="project-fasttalk.svg" alt="Fast-Talk" width="100%" /></a> |
+| <a href="https://github.com/mdistiakislam/FocusFlow"><img src="project-focusflow.svg" alt="FocusFlow" width="100%" /></a> | <a href="https://github.com/mdistiakislam/Education-Management-Software"><img src="project-ems.svg" alt="Education-Management-Software" width="100%" /></a> |
 
 #### More from my work
 
@@ -125,9 +135,9 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-<img src="divider.svg" alt="" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
 
-<img src="section-working.svg" alt="What I'm Working On" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="section-working.svg" alt="What I'm Working On" width="100%" /></a>
 
 | | |
 | --- | --- |
@@ -136,9 +146,9 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-<img src="divider.svg" alt="" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
 
-<img src="section-connect.svg" alt="Connect With Me" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="section-connect.svg" alt="Connect With Me" width="100%" /></a>
 
 <p align="center">
   <a href="https://istiakislam.pro.bd/"><img src="https://img.shields.io/badge/Website-istiakislam.pro.bd-2563EB?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
@@ -149,9 +159,9 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-<img src="divider.svg" alt="" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
 
-<img src="section-quote.svg" alt="Dev Quote" width="100%" />
+<a href="https://github.com/mdistiakislam"><img src="section-quote.svg" alt="Dev Quote" width="100%" /></a>
 
 > "First, solve the problem. Then, write the code." — John Johnson
 

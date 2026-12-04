@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="130" viewBox="0 0 570 130">
+  <rect x="6" y="6" width="558" height="118" rx="16" fill="#000" opacity="0.45"/>
+  <rect x="0" y="0" width="558" height="118" rx="16" fill="#1e293b" stroke="#e34f26" stroke-width="2">
+    <animate attributeName="opacity" values="0.85;1;0.85" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <text x="25" y="38" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#ffffff">Fast-Talk</text>
+  <text x="25" y="68" font-family="Arial, sans-serif" font-size="16" fill="#cbd5e1">Instant and fast private chat platform</text>
+  <text x="25" y="90" font-family="Arial, sans-serif" font-size="16" fill="#cbd5e1"></text>
+  <rect x="25" y="100" width="110" height="18" rx="9" fill="#e34f26"/>
+  <text x="80" y="113" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#0f172a">HTML</text>
+</svg>
