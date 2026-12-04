@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/mdistiakislam">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Md+Istiak+Islam+%F0%9F%91%8B;IT+Support+Specialist+%7C+CRM+%26+Admin;Building+practical+tools+for+real+people;CV+Builders+%E2%80%A2+QR+Tools+%E2%80%A2+Chat+%E2%80%A2+Focus+Tools;Simple+tech%2C+that+just+works" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=ffffff&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Md+Istiak+Islam+%F0%9F%91%8B;IT+Support+Specialist+%7C+CRM+%26+Admin;Building+practical+tools+for+real+people;CV+Builders+%E2%80%A2+QR+Tools+%E2%80%A2+Chat+%E2%80%A2+Focus+Tools;Simple+tech%2C+that+just+works" alt="Typing SVG" />
   </a>
 </p>
 
@@ -11,14 +11,10 @@
   <a href="https://istiakblog.vercel.app/"><img src="https://img.shields.io/badge/Blog-%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A6%95%E0%A6%A5%E0%A6%BE_%E0%A6%93_%E0%A6%9F%E0%A6%BF%E0%A6%AA%E0%A6%B8-16A34A?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog" /></a>
   <a href="https://www.facebook.com/hireistiak"><img src="https://img.shields.io/badge/Facebook-Hello_Istiak-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
   <a href="mailto:hireistiak@gmail.com"><img src="https://img.shields.io/badge/Email-hireistiak@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=mdistiakislam&label=Profile%20views&color=2563EB&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=mdistiakislam&label=Profile%20views&color=ffffff&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
-
-<table>
-<tr>
-<td width="60%" valign="top">
 
 ### ✨ About Me
 
@@ -32,17 +28,6 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 - 🏢 At JBDIT, I work on **Education Management Software** for Bangladesh
 - 🎯 My focus: **simple, useful and fast** — if it needs a manual, it is not finished yet
 - 📍 Rajshahi, Bangladesh • 🌐 [istiakislam.pro.bd](https://istiakislam.pro.bd/)
-
-</td>
-<td width="40%" valign="top" align="center">
-
-<img src="mdii-logo.svg" alt="MDII - Md Istiak Islam" width="280" />
-
-**MDII** — my mark for building in public.
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -154,4 +139,4 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 
 > "First, solve the problem. Then, write the code." — John Johnson
 
-<img src="footer.svg" alt="Md Istiak Islam - MDII" width="100%" />
+<img src="footer.svg" alt="Bangladesh - trees, National Martyrs Memorial, flag and sun" width="100%" />

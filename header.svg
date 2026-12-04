@@ -1,16 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="hbar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="0.35" stop-color="#16A34A"/>
+      <stop offset="0.7" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#EA4335"/>
+    </linearGradient>
+  </defs>
   <rect width="1200" height="320" fill="#ffffff"/>
+  <rect x="0" y="0" width="1200" height="8" fill="url(#hbar)"/>
   <rect x="0" y="300" width="1200" height="8" fill="#166534"/>
+  <rect x="270" y="35" width="660" height="190" rx="22" fill="#14532d"/>
+  <rect x="270" y="35" width="660" height="190" rx="22" fill="none" stroke="#16a34a" stroke-width="3"/>
   <g font-family="Arial, sans-serif">
-    <text x="600" y="110" font-size="62" font-weight="bold" text-anchor="middle" fill="#14532d">Md Istiak Islam</text>
-    <text x="600" y="155" font-size="26" text-anchor="middle" fill="#166534">IT &amp; Ops  |  Building practical web tools</text>
-    <text x="600" y="195" font-family="monospace" font-size="22" text-anchor="middle" fill="#2563EB">&lt;/&gt;  MDII  •  Rajshahi, Bangladesh</text>
+    <text x="600" y="105" font-size="58" font-weight="bold" text-anchor="middle" fill="#ffffff">Md Istiak Islam</text>
+    <text x="600" y="150" font-size="25" text-anchor="middle" fill="#ffffff">IT &amp; Ops  |  Building practical web tools</text>
+    <text x="600" y="190" font-family="monospace" font-size="21" text-anchor="middle" fill="#ffffff">&lt;/&gt;  MDII  •  Rajshahi, Bangladesh</text>
   </g>
-  <g>
-    <path d="M120 60 q6 -8 12 0 q-6 4 -12 0" fill="#14532d"/>
-    <path d="M1050 50 q6 -8 12 0 q-6 4 -12 0" fill="#14532d"/>
-    <path d="M1080 80 q6 -8 12 0 q-6 4 -12 0" fill="#14532d"/>
-    <path d="M150 90 q6 -8 12 0 q-6 4 -12 0" fill="#14532d"/>
+  <g fill="#14532d">
+    <path d="M120 60 q6 -8 12 0 q-6 4 -12 0"/>
+    <path d="M1050 50 q6 -8 12 0 q-6 4 -12 0"/>
+    <path d="M1080 80 q6 -8 12 0 q-6 4 -12 0"/>
+    <path d="M150 90 q6 -8 12 0 q-6 4 -12 0"/>
+    <path d="M520 260 q6 -8 12 0 q-6 4 -12 0"/>
+    <path d="M700 265 q6 -8 12 0 q-6 4 -12 0"/>
+  </g>
+  <g font-family="monospace" font-size="20" fill="#166534">
+    <text x="290" y="270">&lt;code&gt;</text>
+    <text x="830" y="270">&lt;/code&gt;</text>
   </g>
   <g>
     <rect x="78" y="230" width="10" height="70" fill="#7c4a21"/>
