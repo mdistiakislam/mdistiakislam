@@ -16,7 +16,7 @@
 
 ---
 
-### ✨ About Me
+<img src="section-about.svg" alt="About Me" width="100%" />
 
 I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, Bangladesh**, working at **JBDIT**.
 
@@ -31,7 +31,9 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 
 ---
 
-### 🛠️ Tech Stack
+<img src="divider.svg" alt="" width="100%" />
+
+<img src="section-tech.svg" alt="Tech Stack" width="100%" />
 
 My 19 public repositories are built mainly with **HTML, TypeScript and JavaScript** — 12 repos in HTML, 5 in TypeScript and 1 in JavaScript. I build fast, practical web tools that work without a manual.
 
@@ -78,7 +80,9 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-### 📊 GitHub Stats
+<img src="divider.svg" alt="" width="100%" />
+
+<img src="section-stats.svg" alt="GitHub Stats" width="100%" />
 
 <img src="stats-3d.svg" alt="GitHub Analytics - 180 contributions, 19 repos" width="100%" />
 
@@ -104,16 +108,11 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-### ⭐ Featured Projects
+<img src="divider.svg" alt="" width="100%" />
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[Fast-Cv](https://github.com/mdistiakislam/Fast-Cv)** | Build your CV in a minute by just adding your information | JavaScript |
-| **[ATS-CV-Builder-Pro](https://github.com/mdistiakislam/ATS-CV-Builder-Pro)** | ATS-friendly CV in a few steps | HTML |
-| **[Qr-Generator-Pro](https://github.com/mdistiakislam/Qr-Generator-Pro)** | Live QR code and barcode generator. Free forever. | TypeScript |
-| **[Fast-Talk](https://github.com/mdistiakislam/Fast-Talk)** | Instant and fast private chat platform | HTML |
-| **[FocusFlow](https://github.com/mdistiakislam/FocusFlow)** | Focus and productivity tool, live on GitHub | HTML |
-| **[Education-Management-Software](https://github.com/mdistiakislam/Education-Management-Software)** | JBDIT Introducing EMS in Bangladesh | TypeScript |
+<img src="section-projects.svg" alt="Featured Projects" width="100%" />
+
+<img src="projects-3d.svg" alt="Featured Projects - Fast-Cv, ATS-CV-Builder-Pro, Qr-Generator-Pro, Fast-Talk, FocusFlow, Education-Management-Software" width="100%" />
 
 #### More from my work
 
@@ -126,18 +125,22 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-### 🚀 What I'm Working On
+<img src="divider.svg" alt="" width="100%" />
 
-- 📝 Publishing **Bengali tech tips every day** — productivity, online safety, phone and computer care — on [টেককথা ও টিপস](https://istiakblog.vercel.app/) and [Hello Istiak](https://www.facebook.com/hireistiak)
-- 🛡️ Writing about **online safety** — spotting scams, safe passwords, what to do if an account is hacked
-- ⚡ Writing about **productivity** — focus, morning routines, organising files, Pomodoro
-- 💻 Building **fast, free tools** — CVs, QR codes, chat and focus apps that work without a manual
+<img src="section-working.svg" alt="What I'm Working On" width="100%" />
+
+| | |
+| --- | --- |
+| **📝 Bengali tech tips every day**<br/>Productivity, online safety, phone and computer care — on [টেককথা ও টিপস](https://istiakblog.vercel.app/) and [Hello Istiak](https://www.facebook.com/hireistiak) | **🛡️ Online safety**<br/>Spotting scams, safe passwords, what to do if an account is hacked |
+| **⚡ Productivity**<br/>Focus, morning routines, organising files, Pomodoro | **💻 Fast, free tools**<br/>CVs, QR codes, chat and focus apps that work without a manual |
 
 ---
 
-### 🤝 Connect With Me
+<img src="divider.svg" alt="" width="100%" />
 
-<p align="left">
+<img src="section-connect.svg" alt="Connect With Me" width="100%" />
+
+<p align="center">
   <a href="https://istiakislam.pro.bd/"><img src="https://img.shields.io/badge/Website-istiakislam.pro.bd-2563EB?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
   <a href="https://istiakblog.vercel.app/"><img src="https://img.shields.io/badge/Blog-istiakblog.vercel.app-16A34A?style=flat-square&logo=blogger&logoColor=white" alt="Blog" /></a>
   <a href="https://www.facebook.com/hireistiak"><img src="https://img.shields.io/badge/Facebook-Hello_Istiak-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
@@ -146,7 +149,9 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 ---
 
-### ✍️ Dev Quote
+<img src="divider.svg" alt="" width="100%" />
+
+<img src="section-quote.svg" alt="Dev Quote" width="100%" />
 
 > "First, solve the problem. Then, write the code." — John Johnson
 
