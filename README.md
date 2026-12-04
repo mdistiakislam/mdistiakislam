@@ -11,8 +11,12 @@
   <a href="https://istiakblog.vercel.app/"><img src="https://img.shields.io/badge/Blog-%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A6%95%E0%A6%A5%E0%A6%BE_%E0%A6%93_%E0%A6%9F%E0%A6%BF%E0%A6%AA%E0%A6%B8-16A34A?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog" /></a>
   <a href="https://www.facebook.com/hireistiak"><img src="https://img.shields.io/badge/Facebook-Hello_Istiak-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
   <a href="mailto:hireistiak@gmail.com"><img src="https://img.shields.io/badge/Email-hireistiak@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=mdistiakislam&label=Profile%20views&color=ffffff&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=mdistiakislam&label=Profile%20views&color=2563EB&style=for-the-badge" alt="Profile views" />
 </p>
+
+---
+
+<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
 
 ---
 
@@ -39,8 +43,6 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="https://github.com/mdistiakislam"><img src="sub-languages.svg" alt="Languages and Markup" width="100%" /></a>
 
-#### Languages & Markup
-
 | Skill | Level | What I use it for |
 | --- | --- | --- |
 | **HTML5** | ⭐⭐⭐⭐⭐ Main language — 12 repos | CV builders, job portals, chat, focus tools, client websites |
@@ -54,8 +56,6 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 
 <a href="https://github.com/mdistiakislam"><img src="sub-tools.svg" alt="Tools and Platforms" width="100%" /></a>
-
-#### Tools & Platforms
 
 | Tool | What I use it for |
 | --- | --- |
@@ -73,8 +73,6 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 ![Blogger](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)
 
 <a href="https://github.com/mdistiakislam"><img src="sub-itops.svg" alt="IT and Operations" width="100%" /></a>
-
-#### IT & Operations — my day job
 
 | Skill | Where I use it |
 | --- | --- |
@@ -94,7 +92,7 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="https://github.com/mdistiakislam"><img src="activity.svg" alt="Contribution Activity - 185 total contributions" width="100%" /></a>
 
-| | |
+| Stat | Value |
 | --- | --- |
 | **Total Contributions** | **185** (Nov 30, 2025 - Dec 4, 2026) — 40 active days, best day 20 on Apr 11 |
 | **Current Streak** | **1 day** (Dec 4) |
@@ -108,30 +106,41 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 ![TypeScript](https://img.shields.io/badge/TypeScript-5_repos-007ACC?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1_repo-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mdistiakislam&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
-</p>
-
 ---
 
 <a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
 
 <a href="https://github.com/mdistiakislam"><img src="section-projects.svg" alt="Featured Projects" width="100%" /></a>
 
-| | |
-| --- | --- |
-| <a href="https://github.com/mdistiakislam/Fast-Cv"><img src="project-fastcv.svg" alt="Fast-Cv" width="100%" /></a> | <a href="https://github.com/mdistiakislam/ATS-CV-Builder-Pro"><img src="project-ats.svg" alt="ATS-CV-Builder-Pro" width="100%" /></a> |
-| <a href="https://github.com/mdistiakislam/Qr-Generator-Pro"><img src="project-qr.svg" alt="Qr-Generator-Pro" width="100%" /></a> | <a href="https://github.com/mdistiakislam/Fast-Talk"><img src="project-fasttalk.svg" alt="Fast-Talk" width="100%" /></a> |
-| <a href="https://github.com/mdistiakislam/FocusFlow"><img src="project-focusflow.svg" alt="FocusFlow" width="100%" /></a> | <a href="https://github.com/mdistiakislam/Education-Management-Software"><img src="project-ems.svg" alt="Education-Management-Software" width="100%" /></a> |
+<table>
+  <tr>
+    <td><a href="https://github.com/mdistiakislam/Fast-Cv"><img src="project-fastcv.svg" alt="Fast-Cv" width="100%" /></a></td>
+    <td><a href="https://github.com/mdistiakislam/ATS-CV-Builder-Pro"><img src="project-ats.svg" alt="ATS-CV-Builder-Pro" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mdistiakislam/Qr-Generator-Pro"><img src="project-qr.svg" alt="Qr-Generator-Pro" width="100%" /></a></td>
+    <td><a href="https://github.com/mdistiakislam/Fast-Talk"><img src="project-fasttalk.svg" alt="Fast-Talk" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mdistiakislam/FocusFlow"><img src="project-focusflow.svg" alt="FocusFlow" width="100%" /></a></td>
+    <td><a href="https://github.com/mdistiakislam/Education-Management-Software"><img src="project-ems.svg" alt="Education-Management-Software" width="100%" /></a></td>
+  </tr>
+</table>
 
 #### More from my work
 
-- **[portfolio](https://github.com/mdistiakislam/portfolio)** — my personal portfolio site
-- **[Tithi-s-Henna-Artwork](https://github.com/mdistiakislam/Tithi-s-Henna-Artwork)** — website for a professional Henna Artist in Rajshahi
-- **[see](https://github.com/mdistiakislam/see)** — website for Selim English Education
-- **[Job-Portal](https://github.com/mdistiakislam/Job-Portal)** and **[Job-Circuler-Portal-](https://github.com/mdistiakislam/Job-Circuler-Portal-)** — job and circular portals
-- **[Writing-Hub](https://github.com/mdistiakislam/Writing-Hub)**, **[Typing-Speed-Test](https://github.com/mdistiakislam/Typing-Speed-Test)**, **[Exe-Download](https://github.com/mdistiakislam/Exe-Download)** — writing, typing and software download tools
-- **[Istiak_Website](https://github.com/mdistiakislam/Istiak_Website)** and **[exe.pro.bd](https://github.com/mdistiakislam/exe.pro.bd)** — my personal sites
+| Project | What it is |
+| --- | --- |
+| **[portfolio](https://github.com/mdistiakislam/portfolio)** | My personal portfolio site |
+| **[Tithi-s-Henna-Artwork](https://github.com/mdistiakislam/Tithi-s-Henna-Artwork)** | Website for a professional Henna Artist in Rajshahi |
+| **[see](https://github.com/mdistiakislam/see)** | Website for Selim English Education |
+| **[Job-Portal](https://github.com/mdistiakislam/Job-Portal)** | Job portal |
+| **[Job-Circuler-Portal-](https://github.com/mdistiakislam/Job-Circuler-Portal-)** | Job circular portal |
+| **[Writing-Hub](https://github.com/mdistiakislam/Writing-Hub)** | Writing tool |
+| **[Typing-Speed-Test](https://github.com/mdistiakislam/Typing-Speed-Test)** | Typing speed test |
+| **[Exe-Download](https://github.com/mdistiakislam/Exe-Download)** | Software download tool |
+| **[Istiak_Website](https://github.com/mdistiakislam/Istiak_Website)** | My personal site |
+| **[exe.pro.bd](https://github.com/mdistiakislam/exe.pro.bd)** | My personal site |
 
 ---
 
@@ -139,10 +148,16 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="https://github.com/mdistiakislam"><img src="section-working.svg" alt="What I'm Working On" width="100%" /></a>
 
-| | |
-| --- | --- |
-| **📝 Bengali tech tips every day**<br/>Productivity, online safety, phone and computer care — on [টেককথা ও টিপস](https://istiakblog.vercel.app/) and [Hello Istiak](https://www.facebook.com/hireistiak) | **🛡️ Online safety**<br/>Spotting scams, safe passwords, what to do if an account is hacked |
-| **⚡ Productivity**<br/>Focus, morning routines, organising files, Pomodoro | **💻 Fast, free tools**<br/>CVs, QR codes, chat and focus apps that work without a manual |
+<table>
+  <tr>
+    <td><b>📝 Bengali tech tips every day</b><br/>Productivity, online safety, phone and computer care — on <a href="https://istiakblog.vercel.app/">টেককথা ও টিপস</a> and <a href="https://www.facebook.com/hireistiak">Hello Istiak</a></td>
+    <td><b>🛡️ Online safety</b><br/>Spotting scams, safe passwords, what to do if an account is hacked</td>
+  </tr>
+  <tr>
+    <td><b>⚡ Productivity</b><br/>Focus, morning routines, organising files, Pomodoro</td>
+    <td><b>💻 Fast, free tools</b><br/>CVs, QR codes, chat and focus apps that work without a manual</td>
+  </tr>
+</table>
 
 ---
 
@@ -164,5 +179,9 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 <a href="https://github.com/mdistiakislam"><img src="section-quote.svg" alt="Dev Quote" width="100%" /></a>
 
 > "First, solve the problem. Then, write the code." — John Johnson
+
+---
+
+<a href="https://github.com/mdistiakislam"><img src="divider.svg" alt="" width="100%" /></a>
 
 <img src="footer.svg" alt="Bangladesh - trees, National Martyrs Memorial, flag and sun" width="100%" />
