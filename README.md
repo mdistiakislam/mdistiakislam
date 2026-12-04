@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:16A34A,100:F59E0B&height=220&section=header&text=Md%20Istiak%20Islam&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20%26%20Ops%20%7C%20Building%20practical%20web%20tools&descAlignY=56&descSize=18&descAlign=50" width="100%" />
+<img src="header.svg" alt="Md Istiak Islam" width="100%" />
 
 <p align="center">
   <a href="https://github.com/mdistiakislam">
@@ -88,40 +88,27 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 
 ### 📊 GitHub Stats
 
+| | |
+| --- | --- |
+| **Total Contributions** | **180** (Mar 24 - Present) |
+| **Current Streak** | **1 day** (Dec 4) |
+| **Longest Streak** | **4 days** |
+| **Public Repositories** | **19** |
+| **Followers / Following** | **1 / 1** |
+
+#### Most Used Languages
+
+![HTML](https://img.shields.io/badge/HTML-12_repos-E34F26?style=flat-square&logo=html5&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5_repos-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1_repo-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mdistiakislam&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub Stats" height="165" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mdistiakislam&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdistiakislam&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mdistiakislam&theme=tokyo-night&hide_border=true" alt="Contribution Graph" width="100%" />
 </p>
 
 ---
 
 ### ⭐ Featured Projects
-
-<p align="center">
-  <a href="https://github.com/mdistiakislam/Fast-Cv">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mdistiakislam&repo=Fast-Cv&theme=tokyonight&hide_border=true" alt="Fast-Cv" />
-  </a>
-  <a href="https://github.com/mdistiakislam/ATS-CV-Builder-Pro">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mdistiakislam&repo=ATS-CV-Builder-Pro&theme=tokyonight&hide_border=true" alt="ATS-CV-Builder-Pro" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mdistiakislam/Qr-Generator-Pro">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mdistiakislam&repo=Qr-Generator-Pro&theme=tokyonight&hide_border=true" alt="Qr-Generator-Pro" />
-  </a>
-  <a href="https://github.com/mdistiakislam/Fast-Talk">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mdistiakislam&repo=Fast-Talk&theme=tokyonight&hide_border=true" alt="Fast-Talk" />
-  </a>
-</p>
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -163,10 +150,8 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 
 ---
 
-### ✍️ Random Dev Quote
+### ✍️ Dev Quote
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</p>
+> "First, solve the problem. Then, write the code." — John Johnson
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:16A34A,100:2563EB&height=120&section=footer" width="100%" />
+<img src="footer.svg" alt="Md Istiak Islam - MDII" width="100%" />
