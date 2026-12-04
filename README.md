@@ -36,7 +36,7 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 </td>
 <td width="40%" valign="top" align="center">
 
-<img src="mdii-hoodie.png" alt="MDII - Md Istiak Islam" width="280" />
+<img src="mdii-logo.svg" alt="MDII - Md Istiak Islam" width="280" />
 
 **MDII** — my mark for building in public.
 
