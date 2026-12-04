@@ -90,7 +90,7 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 185 contributions, 19 repos" width="100%" /></a>
 
-<a href="#"><img src="activity.svg" alt="Contribution Activity - 185 total contributions" width="100%" /></a>
+<a href="#"><img src="snake.svg" alt="Contribution Snake - 185 total contributions" width="100%" /></a>
 
 | Stat | Value |
 | --- | --- |
