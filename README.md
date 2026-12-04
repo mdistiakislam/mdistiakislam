@@ -33,13 +33,16 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 
 ### 🛠️ Tech Stack
 
+My 19 public repositories are built mainly with **HTML, TypeScript and JavaScript** — 12 repos in HTML, 5 in TypeScript and 1 in JavaScript. I build fast, practical web tools that work without a manual.
+
 #### Languages & Markup
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="Languages" />
-  </a>
-</p>
+| Skill | Level | What I use it for |
+| --- | --- | --- |
+| **HTML5** | ⭐⭐⭐⭐⭐ Main language — 12 repos | CV builders, job portals, chat, focus tools, client websites |
+| **CSS3** | ⭐⭐⭐⭐ | Clean, mobile-responsive design for every tool and site |
+| **JavaScript** | ⭐⭐⭐⭐ | Interactive tools — Fast-Cv, typing test, QR and barcode generator |
+| **TypeScript** | ⭐⭐⭐⭐ — 5 repos | Qr-Generator-Pro, Education Management Software, Istiak_Website |
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -48,11 +51,13 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 
 #### Tools & Platforms
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,firebase,vercel&theme=dark" alt="Tools" />
-  </a>
-</p>
+| Tool | What I use it for |
+| --- | --- |
+| **Git & GitHub** | Version control and publishing all 19 projects, live on GitHub Pages |
+| **VS Code** | My daily editor for HTML, CSS, JavaScript and TypeScript |
+| **Firebase** | Firestore database and Authentication for my personal blog and admin dashboard |
+| **Vercel** | Hosting my Bengali tech blog — [টেককথা ও টিপস](https://istiakblog.vercel.app/) |
+| **Blogger** | My story blog [Amin's Story](https://aminstory0.blogspot.com/) and custom themes |
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
@@ -61,13 +66,15 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Blogger](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)
 
-#### Technical Foundations
+#### IT & Operations — my day job
 
-![Data Structures](https://img.shields.io/badge/Data_Structures-2563EB?style=flat-square)
-![Problem Solving](https://img.shields.io/badge/Problem_Solving-16A34A?style=flat-square)
-![IT Support](https://img.shields.io/badge/IT_Support-F59E0B?style=flat-square)
-![CRM](https://img.shields.io/badge/CRM-EA4335?style=flat-square)
-![Web Development](https://img.shields.io/badge/Web_Development-2563EB?style=flat-square)
+| Skill | Where I use it |
+| --- | --- |
+| **IT Support** | Solving real computer, software and network problems at JBDIT |
+| **CRM** | Managing customers, records and follow-ups |
+| **Administration & Operations** | Daily office operations, documentation and coordination |
+| **Problem Solving** | Breaking a problem down first, then writing the code |
+| **Web Development** | Building the tools above — CVs, QR codes, chat, focus timers, job portals |
 
 ---
 
