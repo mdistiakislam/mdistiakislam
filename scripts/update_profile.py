@@ -1,22 +1,29 @@
 #!/usr/bin/env python3
-"""Auto-update the profile README numbers and the snake graph.
+"""Auto-update the profile README numbers, the snake graph, the monthly
+chart and the latest blog posts.
 
 Runs in GitHub Actions every morning. It fetches the public
 contributions page for mdistiakislam, parses the real daily counts,
-and updates README.md, stats-3d.svg and snake.svg in place.
-If the fetch fails, it exits quietly without changing anything.
-Only numbers that come from that page are ever written.
+and updates README.md, stats-3d.svg, section-stats.svg, snake.svg and
+monthly-chart.svg in place. It also fetches the latest published posts
+from the public blog (istiakblog.vercel.app, Firestore) and refreshes
+the "Latest on the blog" block in README.md.
+If any fetch fails, it exits quietly without changing anything.
+Only numbers that come from those pages are ever written.
 """
+import json
 import re
 import urllib.request
 from collections import Counter
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 USER = "mdistiakislam"
 URL = f"https://github.com/users/{USER}/contributions"
 COLORS = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
+BLOG_HOME = "https://istiakblog.vercel.app/"
+DHAKA = timezone(timedelta(hours=6))
 
 
 def fetch_series():
@@ -53,6 +60,116 @@ def streaks(series):
         else:
             break
     return longest, cur
+
+
+def monthly_totals(series):
+    """Last 12 calendar months present in the series, oldest first."""
+    mon = Counter()
+    for s in series:
+        mon[s["date"][:7]] += s["count"]
+    months = sorted(mon)[-12:]
+    return [(m, mon[m]) for m in months]
+
+
+def monthly_chart_svg(series):
+    months = monthly_totals(series)
+    total = sum(c for _, c in months)
+    first_m = datetime.strptime(months[0][0], "%Y-%m").strftime("%b %Y")
+    last_m = datetime.strptime(months[-1][0], "%Y-%m").strftime("%b %Y")
+    top = max(c for _, c in months) or 1
+    baseline, max_h = 320, 200
+    bars = []
+    for i, (ym, count) in enumerate(months):
+        x = 80 + i * 90
+        h = round(count / top * max_h) if count else 0
+        y = baseline - h
+        label = datetime.strptime(ym, "%Y-%m").strftime("%b")
+        bars.append(
+            f'  <g font-family="Arial, sans-serif" text-anchor="middle">\n'
+            f'    <rect x="{x}" y="{baseline}" width="64" height="{h}" rx="8" fill="#22c55e">\n'
+            f'      <animate attributeName="y" from="{baseline}" to="{y}" dur="1s" fill="freeze"/>\n'
+            f'      <animate attributeName="height" from="0" to="{h}" dur="1s" fill="freeze"/>\n'
+            f'    </rect>\n'
+            f'    <text x="{x + 32}" y="{y - 10}" font-size="18" font-weight="bold" fill="#ffffff">{count}</text>\n'
+            f'    <text x="{x + 32}" y="{baseline + 28}" font-size="16" fill="#94a3b8">{label}</text>\n'
+            f'  </g>')
+    grid = "\n".join(bars)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <rect width="1200" height="380" rx="24" fill="#0f172a"/>
+  <text x="600" y="48" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#ffffff">Monthly Contributions</text>
+  <text x="600" y="74" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#94a3b8">{first_m} – {last_m}  •  {total} contributions in the last 12 months</text>
+{grid}
+  <line x1="60" y1="{baseline}" x2="1140" y2="{baseline}" stroke="#334155" stroke-width="2"/>
+</svg>'''
+
+
+def fetch_latest_posts(limit=3):
+    """Latest published posts from the public blog.
+
+    The blog is a JS app backed by Firestore. Its Firebase web config
+    (public web API key + database id) is shipped in the public JS
+    bundle served to every visitor, so it is read from the live bundle
+    at run time instead of being stored in this repo.
+    """
+    req = urllib.request.Request(BLOG_HOME, headers={"User-Agent": "Mozilla/5.0"})
+    home = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
+    m = re.search(r'src="(/assets/index-[^"]+\.js)"', home)
+    if not m:
+        raise ValueError("blog JS bundle not found on homepage")
+    bundle_url = "https://istiakblog.vercel.app" + m.group(1)
+    req = urllib.request.Request(bundle_url, headers={"User-Agent": "Mozilla/5.0"})
+    bundle = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
+    keys = re.findall(r"AIza[0-9A-Za-z_\-]{20,}", bundle)
+    dbm = re.search(r"firestoreDatabaseId:`([^`]+)`", bundle)
+    projm = re.search(r"projectId:`([^`]+)`", bundle)
+    if not keys or not dbm or not projm:
+        raise ValueError("Firebase config not found in blog bundle")
+    body = json.dumps({"structuredQuery": {
+        "from": [{"collectionId": "posts"}],
+        "where": {"fieldFilter": {"field": {"fieldPath": "status"},
+                                  "op": "EQUAL", "value": {"stringValue": "published"}}},
+        "orderBy": [{"field": {"fieldPath": "createdAt"}, "direction": "DESCENDING"}],
+        "limit": limit}}).encode()
+    url = (f"https://firestore.googleapis.com/v1/projects/{projm.group(1)}"
+           f"/databases/{dbm.group(1)}/documents:runQuery?key={keys[0]}")
+    last_exc = None
+    for _attempt in range(3):
+        try:
+            req = urllib.request.Request(url, data=body,
+                                         headers={"Content-Type": "application/json",
+                                                  "User-Agent": "Mozilla/5.0"})
+            out = json.load(urllib.request.urlopen(req, timeout=20))
+            break
+        except Exception as exc:  # noqa: BLE001 - retry once more
+            last_exc = exc
+    else:
+        raise ValueError(f"Firestore query failed: {last_exc}")
+    posts = []
+    for item in out:
+        doc = item.get("document")
+        if not doc:
+            continue
+        f = doc.get("fields", {})
+        title = f.get("title", {}).get("stringValue", "")
+        # createdAt is stored as an ISO string in this blog, not a timestamp
+        created = (f.get("createdAt", {}).get("stringValue", "")
+                   or f.get("createdAt", {}).get("timestampValue", ""))
+        if not title or not created:
+            continue
+        day = datetime.fromisoformat(created.replace("Z", "+00:00")).astimezone(DHAKA)
+        posts.append({"title": title, "date": day.strftime("%b %-d, %Y")})
+    if not posts:
+        raise ValueError("no published posts returned")
+    return posts
+
+
+def blog_block(posts):
+    lines = ["<!-- BLOG-LATEST-START -->",
+             "- 📝 **Latest on the blog:**"]
+    for p in posts:
+        lines.append(f"  - [{p['title']}]({BLOG_HOME}) — {p['date']}")
+    lines.append("<!-- BLOG-LATEST-END -->")
+    return "\n".join(lines)
 
 
 def snake_svg(total, series):
@@ -121,15 +238,43 @@ def main():
     text = readme.read_text()
     new_text = re.sub(r"\b\d+ total contributions\b", f"{total} total contributions", text)
     new_text = re.sub(r"\b\d+ contributions\b", f"{total} contributions", new_text)
-    # stats table row: total + date range + active days + best day
+    # stats table rows: total + date range + active days + best day, streaks
     best = max(series, key=lambda s: s["count"])
     best_day = date(*map(int, best["date"].split("-"))).strftime("%b %-d")
     first_fmt = date(*map(int, first.split("-"))).strftime("%b %-d, %Y")
     last_fmt = date(*map(int, last.split("-"))).strftime("%b %-d, %Y")
+    last_day_fmt = date(*map(int, last.split("-"))).strftime("%b %-d")
     new_text = re.sub(
         r"\*\*Total Contributions\*\* \| \*\*\d+\*\* \([^)]+\) — [^\n|]+",
         f"**Total Contributions** | **{total}** ({first_fmt} - {last_fmt}) — {active} active days, best day {best['count']} on {best_day} ",
         new_text)
+    new_text = re.sub(
+        r"\*\*Current Streak\*\* \| \*\*\d+ days?\*\* \([^)]+\)",
+        f"**Current Streak** | **{current} {'day' if current == 1 else 'days'}** ({last_day_fmt})",
+        new_text)
+    new_text = re.sub(
+        r"\*\*Longest Streak\*\* \| \*\*\d+ days?\*\*",
+        f"**Longest Streak** | **{longest} days**",
+        new_text)
+    # monthly text table under the chart (keep the 12-month row in sync)
+    months = monthly_totals(series)
+    header = "| Month | " + " | ".join(
+        datetime.strptime(m, "%Y-%m").strftime("%b") for m, _ in months) + " |"
+    row = "| **Contributions** | " + " | ".join(str(c) for _, c in months) + " |"
+    new_text = re.sub(r"\| Month \|(?:[^|\n]+\|)+\n\| ---.*\n\| \*\*Contributions\*\* \|[^\n]*",
+                      f"{header}\n| " + " | ".join(["---"] * (len(months) + 1)) + " |\n" + row,
+                      new_text)
+    # latest blog posts block (between markers); leave unchanged on failure
+    try:
+        posts = fetch_latest_posts()
+        block = blog_block(posts)
+        new_text, n = re.subn(
+            r"<!-- BLOG-LATEST-START -->.*?<!-- BLOG-LATEST-END -->",
+            lambda _: block, new_text, flags=re.S)
+        if n:
+            print(f"blog latest: {[p['title'][:40] for p in posts]}")
+    except Exception as exc:  # noqa: BLE001
+        print(f"blog fetch failed, leaving blog list unchanged: {exc}")
     if new_text != text:
         readme.write_text(new_text)
         changed.append("README.md")
@@ -138,15 +283,30 @@ def main():
     st = stats.read_text()
     new_st = re.sub(r"\d+ contributions  •  \d+ active days", f"{total} contributions  •  {active} active days", st)
     new_st = re.sub(r">\d+</text>\n    <text x=\"225\" y=\"190\"", f">{total}</text>\n    <text x=\"225\" y=\"190\"", new_st)
+    new_st = re.sub(r"Streak: \d+ days?", f"Streak: {current} {'day' if current == 1 else 'days'}", new_st)
+    new_st = re.sub(r"Longest: \d+ days?", f"Longest: {longest} days", new_st)
     if new_st != st:
         stats.write_text(new_st)
         changed.append("stats-3d.svg")
+
+    section_stats = ROOT / "section-stats.svg"
+    ss = section_stats.read_text()
+    new_ss = re.sub(r">\d+ contributions</text>", f">{total} contributions</text>", ss)
+    if new_ss != ss:
+        section_stats.write_text(new_ss)
+        changed.append("section-stats.svg")
 
     snake = ROOT / "snake.svg"
     new_snake = snake_svg(total, series)
     if snake.read_text() != new_snake:
         snake.write_text(new_snake)
         changed.append("snake.svg")
+
+    chart = ROOT / "monthly-chart.svg"
+    new_chart = monthly_chart_svg(series)
+    if not chart.exists() or chart.read_text() != new_chart:
+        chart.write_text(new_chart)
+        changed.append("monthly-chart.svg")
 
     print(f"total={total} active={active} longest_streak={longest} current_streak={current} changed={changed}")
 

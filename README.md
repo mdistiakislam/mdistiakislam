@@ -1,4 +1,4 @@
-<a href="#"><img src="header.svg" alt="Md Istiak Islam" width="100%" /></a>
+<a href="#"><picture><source media="(prefers-color-scheme: dark)" srcset="header-dark.svg" /><img src="header.svg" alt="Md Istiak Islam" width="100%" /></picture></a>
 
 <p align="center">
   <a href="https://github.com/mdistiakislam">
@@ -44,7 +44,12 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 - 🌱 **Right now:** Publishing Bengali tech tips every day on [টেককথা ও টিপস](https://istiakblog.vercel.app/) and on my Facebook Page [Hello Istiak](https://www.facebook.com/hireistiak)
 - 🔭 **Working on:** Education Management Software at JBDIT, and fast, free web tools — CVs, QR codes, chat and focus apps
 - 💬 **Ask me about:** IT Support, CRM, administration, CV builders and practical web tools
-- 📝 **Latest blog post (Dec 5, 2026):** [ফেসবুক অ্যাকাউন্ট হ্যাক হলে যা করবেন: ৪টি জরুরি ধাপে অ্যাকাউন্ট ফিরে পান](https://istiakblog.vercel.app/) — password reset, unknown device logout, reporting and two-factor authentication
+<!-- BLOG-LATEST-START -->
+- 📝 **Latest on the blog:**
+  - [ফেসবুক অ্যাকাউন্ট হ্যাক হলে যা করবেন: ৪টি জরুরি ধাপে অ্যাকাউন্ট ফিরে পান](https://istiakblog.vercel.app/) — Dec 5, 2026
+  - [কীবোর্ড শর্টকাট: কম্পিউটারের ৫টি শর্টকাটে প্রতিদিন সময় বাঁচান](https://istiakblog.vercel.app/) — Dec 5, 2026
+  - [পাসওয়ার্ড নিরাপদ রাখার নিয়ম: একই পাসওয়ার্ড সব জায়গায় নয় কেন](https://istiakblog.vercel.app/) — Dec 4, 2026
+<!-- BLOG-LATEST-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
@@ -99,17 +104,25 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="#"><img src="section-stats.svg" alt="GitHub Stats" width="100%" /></a>
 
-<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 189 contributions, 19 repos" width="100%" /></a>
+<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 191 contributions, 19 repos" width="100%" /></a>
 
-<a href="#"><img src="snake.svg" alt="Contribution Snake - 189 total contributions" width="100%" /></a>
+<a href="#"><img src="snake.svg" alt="Contribution Snake - 191 total contributions" width="100%" /></a>
 
 | Stat | Value |
 | --- | --- |
-| **Total Contributions** | **189** (Nov 30, 2025 - Dec 5, 2026) — 40 active days, best day 20 on Apr 11 |
-| **Current Streak** | **1 day** (Dec 4) |
+| **Total Contributions** | **191** (Nov 30, 2025 - Dec 5, 2026) — 41 active days, best day 20 on Apr 11 |
+| **Current Streak** | **2 days** (Dec 5) |
 | **Longest Streak** | **4 days** |
 | **Public Repositories** | **19** |
 | **Followers / Following** | **1 / 1** |
+
+<a href="#"><img src="sub-monthly.svg" alt="Monthly Contributions" width="100%" /></a>
+
+<a href="#"><img src="monthly-chart.svg" alt="Monthly contributions, January to December 2026" width="100%" /></a>
+
+| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Contributions** | 0 | 0 | 27 | 37 | 24 | 7 | 22 | 3 | 0 | 29 | 28 | 14 |
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
@@ -165,6 +178,19 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
+<a href="#"><img src="section-clients.svg" alt="Clients" width="100%" /></a>
+
+Real websites I built for real people in Rajshahi:
+
+| Client | What I built | Links |
+| --- | --- | --- |
+| **Tithi's Henna Artwork** — Nakhshi Organic Henna, Rajshahi | 100% chemical-free organic henna, bridal mehndi and henna products — online pre-order, gallery, bKash/Nagad and cash on delivery, home service across Rajshahi | [Repo](https://github.com/mdistiakislam/Tithi-s-Henna-Artwork) · [Live](https://mdistiakislam.github.io/Tithi-s-Henna-Artwork/) |
+| **Selim English Education** — Md. Selim Aktar, Rajshahi | Official online bookstore and 3D bookshelf for the English author and educator — browse published and upcoming books, order by phone, bKash/Nagad payment, nationwide Bangladesh Post Office Speed Post delivery | [Repo](https://github.com/mdistiakislam/see) · [Live](https://mdistiakislam.github.io/see/) |
+
+---
+
+<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
+
 <a href="#"><img src="section-working.svg" alt="What I'm Working On" width="100%" /></a>
 
 <table>
@@ -203,4 +229,4 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
-<a href="#"><img src="footer.svg" alt="Bangladesh - trees, National Martyrs Memorial, flag and sun" width="100%" /></a>
+<a href="#"><picture><source media="(prefers-color-scheme: dark)" srcset="footer-dark.svg" /><img src="footer.svg" alt="Bangladesh - trees, National Martyrs Memorial, flag and sun" width="100%" /></picture></a>
