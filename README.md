@@ -35,6 +35,17 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 
 ---
 
+---
+
+<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
+
+<a href="#"><img src="section-now.svg" alt="Now and Latest" width="100%" /></a>
+
+- 🌱 **Right now:** Publishing Bengali tech tips every day on [টেককথা ও টিপস](https://istiakblog.vercel.app/) and on my Facebook Page [Hello Istiak](https://www.facebook.com/hireistiak)
+- 🔭 **Working on:** Education Management Software at JBDIT, and fast, free web tools — CVs, QR codes, chat and focus apps
+- 💬 **Ask me about:** IT Support, CRM, administration, CV builders and practical web tools
+- 📝 **Latest blog post (Dec 5, 2026):** [ফেসবুক অ্যাকাউন্ট হ্যাক হলে যা করবেন: ৪টি জরুরি ধাপে অ্যাকাউন্ট ফিরে পান](https://istiakblog.vercel.app/) — password reset, unknown device logout, reporting and two-factor authentication
+
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
 <a href="#"><img src="section-tech.svg" alt="Tech Stack" width="100%" /></a>
@@ -88,13 +99,13 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="#"><img src="section-stats.svg" alt="GitHub Stats" width="100%" /></a>
 
-<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 185 contributions, 19 repos" width="100%" /></a>
+<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 189 contributions, 19 repos" width="100%" /></a>
 
-<a href="#"><img src="snake.svg" alt="Contribution Snake - 185 total contributions" width="100%" /></a>
+<a href="#"><img src="snake.svg" alt="Contribution Snake - 189 total contributions" width="100%" /></a>
 
 | Stat | Value |
 | --- | --- |
-| **Total Contributions** | **185** (Nov 30, 2025 - Dec 4, 2026) — 40 active days, best day 20 on Apr 11 |
+| **Total Contributions** | **189** (Nov 30, 2025 - Dec 5, 2026) — 40 active days, best day 20 on Apr 11 |
 | **Current Streak** | **1 day** (Dec 4) |
 | **Longest Streak** | **4 days** |
 | **Public Repositories** | **19** |
@@ -119,11 +130,11 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 <table>
   <tr>
     <td><a href="https://github.com/mdistiakislam/Fast-Cv"><img src="project-fastcv.svg" alt="Fast-Cv" width="100%" /></a></td>
-    <td><a href="https://github.com/mdistiakislam/ATS-CV-Builder-Pro"><img src="project-ats.svg" alt="ATS-CV-Builder-Pro" width="100%" /></a></td>
+    <td><a href="https://github.com/mdistiakislam/Tithi-s-Henna-Artwork"><img src="project-tithi.svg" alt="Tithi-s-Henna-Artwork" width="100%" /></a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/mdistiakislam/Qr-Generator-Pro"><img src="project-qr.svg" alt="Qr-Generator-Pro" width="100%" /></a></td>
-    <td><a href="https://github.com/mdistiakislam/Fast-Talk"><img src="project-fasttalk.svg" alt="Fast-Talk" width="100%" /></a></td>
+    <td><a href="https://github.com/mdistiakislam/Typing-Speed-Test"><img src="project-typing.svg" alt="Typing-Speed-Test" width="100%" /></a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/mdistiakislam/FocusFlow"><img src="project-focusflow.svg" alt="FocusFlow" width="100%" /></a></td>
@@ -137,18 +148,18 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="#"><img src="sub-morework.svg" alt="More From My Work" width="100%" /></a>
 
-| Project | What it is |
-| --- | --- |
-| **[portfolio](https://github.com/mdistiakislam/portfolio)** | My personal portfolio site |
-| **[Tithi-s-Henna-Artwork](https://github.com/mdistiakislam/Tithi-s-Henna-Artwork)** | Website for a professional Henna Artist in Rajshahi |
-| **[see](https://github.com/mdistiakislam/see)** | Website for Selim English Education |
-| **[Job-Portal](https://github.com/mdistiakislam/Job-Portal)** | Job portal |
-| **[Job-Circuler-Portal-](https://github.com/mdistiakislam/Job-Circuler-Portal-)** | Job circular portal |
-| **[Writing-Hub](https://github.com/mdistiakislam/Writing-Hub)** | Writing tool |
-| **[Typing-Speed-Test](https://github.com/mdistiakislam/Typing-Speed-Test)** | Typing speed test |
-| **[Exe-Download](https://github.com/mdistiakislam/Exe-Download)** | Software download tool |
-| **[Istiak_Website](https://github.com/mdistiakislam/Istiak_Website)** | My personal site |
-| **[exe.pro.bd](https://github.com/mdistiakislam/exe.pro.bd)** | My personal site |
+| Project | What it is | Live demo |
+| --- | --- | --- |
+| **[portfolio](https://github.com/mdistiakislam/portfolio)** | My personal portfolio site | [Live](https://mdistiakislam.github.io/portfolio/) |
+| **[ATS-CV-Builder-Pro](https://github.com/mdistiakislam/ATS-CV-Builder-Pro)** | ATS-friendly CV in a few steps | [Live](https://mdistiakislam.github.io/ATS-CV-Builder-Pro/) |
+| **[Fast-Talk](https://github.com/mdistiakislam/Fast-Talk)** | Instant and fast private chat platform | [Live](https://mdistiakislam.github.io/Fast-Talk/) |
+| **[see](https://github.com/mdistiakislam/see)** | Website for Selim English Education | [Live](https://mdistiakislam.github.io/see/) |
+| **[Job-Portal](https://github.com/mdistiakislam/Job-Portal)** | Job portal | [Live](https://mdistiakislam.github.io/Job-Portal/) |
+| **[Job-Circuler-Portal-](https://github.com/mdistiakislam/Job-Circuler-Portal-)** | Job circular portal | [Live](https://mdistiakislam.github.io/Job-Circuler-Portal-/) |
+| **[Writing-Hub](https://github.com/mdistiakislam/Writing-Hub)** | Writing tool | [Live](https://mdistiakislam.github.io/Writing-Hub/) |
+| **[Exe-Download](https://github.com/mdistiakislam/Exe-Download)** | Software download tool | [Live](https://mdistiakislam.github.io/Exe-Download/) |
+| **[Istiak_Website](https://github.com/mdistiakislam/Istiak_Website)** | My personal site | [Live](https://mdistiakislam.github.io/Istiak_Website/) |
+| **[exe.pro.bd](https://github.com/mdistiakislam/exe.pro.bd)** | My personal site | [Live](https://mdistiakislam.github.io/exe.pro.bd/) |
 
 ---
 
