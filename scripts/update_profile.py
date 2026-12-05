@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Auto-update the profile README numbers, the snake graph, the monthly
-chart and the latest blog posts.
+chart, the latest blog posts and the 2026 goals progress.
 
 Runs in GitHub Actions every morning. It fetches the public
 contributions page for mdistiakislam, parses the real daily counts,
@@ -12,6 +12,7 @@ If any fetch fails, it exits quietly without changing anything.
 Only numbers that come from those pages are ever written.
 """
 import json
+import os
 import re
 import urllib.request
 from collections import Counter
@@ -103,13 +104,13 @@ def monthly_chart_svg(series):
 </svg>'''
 
 
-def fetch_latest_posts(limit=3):
-    """Latest published posts from the public blog.
+def fetch_firebase_config():
+    """Firebase web config, read from the live public JS bundle at run time.
 
     The blog is a JS app backed by Firestore. Its Firebase web config
     (public web API key + database id) is shipped in the public JS
     bundle served to every visitor, so it is read from the live bundle
-    at run time instead of being stored in this repo.
+    instead of being stored in this repo.
     """
     req = urllib.request.Request(BLOG_HOME, headers={"User-Agent": "Mozilla/5.0"})
     home = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
@@ -124,14 +125,18 @@ def fetch_latest_posts(limit=3):
     projm = re.search(r"projectId:`([^`]+)`", bundle)
     if not keys or not dbm or not projm:
         raise ValueError("Firebase config not found in blog bundle")
+    url = (f"https://firestore.googleapis.com/v1/projects/{projm.group(1)}"
+           f"/databases/{dbm.group(1)}/documents:runQuery?key={keys[0]}")
+    return url
+
+
+def run_posts_query(url, limit):
     body = json.dumps({"structuredQuery": {
         "from": [{"collectionId": "posts"}],
         "where": {"fieldFilter": {"field": {"fieldPath": "status"},
                                   "op": "EQUAL", "value": {"stringValue": "published"}}},
         "orderBy": [{"field": {"fieldPath": "createdAt"}, "direction": "DESCENDING"}],
         "limit": limit}}).encode()
-    url = (f"https://firestore.googleapis.com/v1/projects/{projm.group(1)}"
-           f"/databases/{dbm.group(1)}/documents:runQuery?key={keys[0]}")
     last_exc = None
     for _attempt in range(3):
         try:
@@ -144,7 +149,7 @@ def fetch_latest_posts(limit=3):
             last_exc = exc
     else:
         raise ValueError(f"Firestore query failed: {last_exc}")
-    posts = []
+    docs = []
     for item in out:
         doc = item.get("document")
         if not doc:
@@ -157,10 +162,59 @@ def fetch_latest_posts(limit=3):
         if not title or not created:
             continue
         day = datetime.fromisoformat(created.replace("Z", "+00:00")).astimezone(DHAKA)
-        posts.append({"title": title, "date": day.strftime("%b %-d, %Y")})
+        docs.append({"title": title, "date": day.strftime("%b %-d, %Y")})
+    return docs
+
+
+def fetch_latest_posts(limit=3):
+    """Latest published posts from the public blog."""
+    url = fetch_firebase_config()
+    posts = run_posts_query(url, limit)
     if not posts:
         raise ValueError("no published posts returned")
     return posts
+
+
+def fetch_published_count():
+    """Total number of published posts on the public blog."""
+    url = fetch_firebase_config()
+    return len(run_posts_query(url, 100))
+
+
+def fetch_github_user_stats():
+    """Followers, total stars and total forks from the public GitHub API.
+
+    Uses GITHUB_TOKEN when the workflow provides it (authenticated
+    requests get a much higher rate limit); without a token the
+    unauthenticated 60-requests-per-hour limit can return 403, and the
+    caller falls back to the values already in the README.
+    """
+    headers = {"User-Agent": "Mozilla/5.0", "Accept": "application/vnd.github+json"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(
+        f"https://api.github.com/users/{USER}", headers=headers)
+    user = json.load(urllib.request.urlopen(req, timeout=20))
+    req = urllib.request.Request(
+        f"https://api.github.com/users/{USER}/repos?per_page=100", headers=headers)
+    repos = json.load(urllib.request.urlopen(req, timeout=20))
+    stars = sum(r.get("stargazers_count", 0) for r in repos)
+    forks = sum(r.get("forks_count", 0) for r in repos)
+    return {"followers": user.get("followers", 0), "stars": stars, "forks": forks}
+
+
+def goals_block(total, current_streak, stars, followers, published, today):
+    lines = ["<!-- GOALS-START -->",
+             f"| Goal | Target | Progress ({today}) |",
+             "| --- | --- | --- |",
+             f"| **Contributions** — keep building every day | 250 by Dec 31 | **{total} / 250** |",
+             f"| **Stars** — earn my first stars on GitHub | 5 stars | **{stars} / 5** |",
+             f"| **Followers** — grow the people following my work | 5 followers | **{followers} / 5** |",
+             f"| **December streak** — code every day until Dec 31 | Daily to Dec 31 | **{current_streak}-day streak** |",
+             f"| **Blog articles** — publish on টেককথা ও টিপস | 15 by Dec 31 | **{published} / 15** |",
+             "<!-- GOALS-END -->"]
+    return "\n".join(lines)
 
 
 def blog_block(posts):
@@ -265,6 +319,7 @@ def main():
                       f"{header}\n| " + " | ".join(["---"] * (len(months) + 1)) + " |\n" + row,
                       new_text)
     # latest blog posts block (between markers); leave unchanged on failure
+    published_count = None
     try:
         posts = fetch_latest_posts()
         block = blog_block(posts)
@@ -273,8 +328,41 @@ def main():
             lambda _: block, new_text, flags=re.S)
         if n:
             print(f"blog latest: {[p['title'][:40] for p in posts]}")
+        published_count = fetch_published_count()
     except Exception as exc:  # noqa: BLE001
         print(f"blog fetch failed, leaving blog list unchanged: {exc}")
+    # 2026 goals block (between markers). Contributions, streak and date
+    # come from the contributions page fetched above, so they are always
+    # fresh; stars, followers and blog count fall back to the values
+    # already in the README when their fetch fails.
+    try:
+        stars_m = re.search(r"\| \*\*Stars\*\*.*?\| \*\*(\d+) / 5\*\*", new_text)
+        followers_m = re.search(r"\| \*\*Followers\*\*.*?\| \*\*(\d+) / 5\*\*", new_text)
+        blog_m = re.search(r"\| \*\*Blog articles\*\*.*?\| \*\*(\d+) / 15\*\*", new_text)
+        stars = int(stars_m.group(1)) if stars_m else 0
+        followers = int(followers_m.group(1)) if followers_m else 0
+        count = int(blog_m.group(1)) if blog_m else None
+        try:
+            stats = fetch_github_user_stats()
+            stars, followers = stats["stars"], stats["followers"]
+        except Exception as exc:  # noqa: BLE001 - keep the README values
+            print(f"github api failed, keeping goals stars/followers: {exc}")
+        try:
+            count = published_count if published_count is not None else fetch_published_count()
+        except Exception as exc:  # noqa: BLE001 - keep the README value
+            print(f"blog count failed, keeping goals blog count: {exc}")
+        if count is None:
+            raise ValueError("no blog count available")
+        today = datetime.now(DHAKA).strftime("%b %-d, %Y")
+        block = goals_block(total, current, stars, followers, count, today)
+        new_text, n = re.subn(
+            r"<!-- GOALS-START -->.*?<!-- GOALS-END -->",
+            lambda _: block, new_text, flags=re.S)
+        if n:
+            print(f"goals: contributions={total} stars={stars} "
+                  f"followers={followers} streak={current} blog={count}")
+    except Exception as exc:  # noqa: BLE001
+        print(f"goals update failed, leaving goals unchanged: {exc}")
     if new_text != text:
         readme.write_text(new_text)
         changed.append("README.md")
