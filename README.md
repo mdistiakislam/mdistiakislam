@@ -60,10 +60,10 @@ Targets for the end of 2026 — these are goals I am working towards, not things
 <!-- GOALS-START -->
 | Goal | Target | Progress (Dec 5, 2026) |
 | --- | --- | --- |
-| **Contributions** — keep building every day | 250 by Dec 31 | **199 / 250** |
+| **Contributions** — keep building every day | 250 by Dec 31 | **232 / 250** |
 | **Stars** — earn my first stars on GitHub | 5 stars | **0 / 5** |
 | **Followers** — grow the people following my work | 5 followers | **1 / 5** |
-| **December streak** — code every day until Dec 31 | Daily to Dec 31 | **2-day streak** |
+| **December streak** — code every day until Dec 31 | Daily to Dec 31 | **3-day streak** |
 | **Blog articles** — publish on টেককথা ও টিপস | 15 by Dec 31 | **11 / 15** |
 <!-- GOALS-END -->
 
@@ -120,14 +120,14 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="#"><img src="section-stats.svg" alt="GitHub Stats" width="100%" /></a>
 
-<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 199 contributions, 19 repos" width="100%" /></a>
+<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 232 contributions, 19 repos" width="100%" /></a>
 
-<a href="#"><img src="snake.svg" alt="Contribution Snake - 199 total contributions" width="100%" /></a>
+<a href="#"><img src="snake.svg" alt="Contribution Snake - 232 total contributions" width="100%" /></a>
 
 | Stat | Value |
 | --- | --- |
-| **Total Contributions** | **199** (Nov 30, 2025 - Dec 5, 2026) — 41 active days, best day 20 on Apr 11 |
-| **Current Streak** | **2 days** (Dec 5) |
+| **Total Contributions** | **232** (Nov 30, 2025 - Dec 5, 2026) — 48 active days, best day 20 on Apr 11 |
+| **Current Streak** | **3 days** (Dec 5) |
 | **Longest Streak** | **4 days** |
 | **Public Repositories** | **19** |
 | **Followers / Following** | **1 / 1** |
@@ -138,7 +138,7 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 | Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Contributions** | 0 | 0 | 27 | 37 | 24 | 7 | 22 | 3 | 0 | 29 | 28 | 22 |
+| **Contributions** | 0 | 0 | 27 | 37 | 24 | 26 | 22 | 7 | 0 | 29 | 30 | 30 |
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
