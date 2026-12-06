@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
   <rect width="1200" height="380" rx="24" fill="#0f172a"/>
   <text x="600" y="48" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#ffffff">Monthly Contributions</text>
-  <text x="600" y="74" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#94a3b8">Jan 2026 – Dec 2026  •  232 contributions in the last 12 months</text>
+  <text x="600" y="74" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#94a3b8">Jan 2026 – Dec 2026  •  233 contributions in the last 12 months</text>
   <g font-family="Arial, sans-serif" text-anchor="middle">
     <rect x="80" y="320" width="64" height="0" rx="8" fill="#22c55e">
       <animate attributeName="y" from="320" to="320" dur="1s" fill="freeze"/>
@@ -91,11 +91,11 @@
     <text x="1012" y="348" font-size="16" fill="#94a3b8">Nov</text>
   </g>
   <g font-family="Arial, sans-serif" text-anchor="middle">
-    <rect x="1070" y="320" width="64" height="162" rx="8" fill="#22c55e">
-      <animate attributeName="y" from="320" to="158" dur="1s" fill="freeze"/>
-      <animate attributeName="height" from="0" to="162" dur="1s" fill="freeze"/>
+    <rect x="1070" y="320" width="64" height="168" rx="8" fill="#22c55e">
+      <animate attributeName="y" from="320" to="152" dur="1s" fill="freeze"/>
+      <animate attributeName="height" from="0" to="168" dur="1s" fill="freeze"/>
     </rect>
-    <text x="1102" y="148" font-size="18" font-weight="bold" fill="#ffffff">30</text>
+    <text x="1102" y="142" font-size="18" font-weight="bold" fill="#ffffff">31</text>
     <text x="1102" y="348" font-size="16" fill="#94a3b8">Dec</text>
   </g>
   <line x1="60" y1="320" x2="1140" y2="320" stroke="#334155" stroke-width="2"/>
