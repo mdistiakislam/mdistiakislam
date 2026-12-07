@@ -46,9 +46,9 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 - 💬 **Ask me about:** IT Support, CRM, administration, CV builders and practical web tools
 <!-- BLOG-LATEST-START -->
 - 📝 **Latest on the blog:**
-  - [লক স্ক্রিনে নম্বর দেখানোর সেটিং: ফোন হারিয়ে গেলে ফিরে পাওয়ার সহজ উপায়](https://istiakblog.vercel.app/) — Dec 6, 2026
-  - [টু-ডু লিস্ট আসলে কাজ করে না কেন: ৩টি ভুল আর সমাধান](https://istiakblog.vercel.app/) — Dec 5, 2026
-  - [ফেসবুক অ্যাকাউন্ট হ্যাক হলে যা করবেন: ৪টি জরুরি ধাপে অ্যাকাউন্ট ফিরে পান](https://istiakblog.vercel.app/) — Dec 5, 2026
+  - [মিটিংয়ে নোট নেওয়ার Cornell পদ্ধতি: পরে খুঁজে পাওয়া যায় এমন নোট](https://istiakblog.vercel.app/) — Dec 7, 2026
+  - [অটোফিল নিরাপদে ব্যবহার করার উপায়: ফর্ম ভরার আগে যা জানবেন](https://istiakblog.vercel.app/) — Dec 6, 2026
+  - [শেয়ার্ড কম্পিউটারে ফাইল নিরাপদ রাখার ৫টি উপায়](https://istiakblog.vercel.app/) — Dec 6, 2026
 <!-- BLOG-LATEST-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
@@ -58,13 +58,13 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 Targets for the end of 2026 — these are goals I am working towards, not things I have already done. Progress is updated automatically every day.
 
 <!-- GOALS-START -->
-| Goal | Target | Progress (Dec 6, 2026) |
+| Goal | Target | Progress (Dec 7, 2026) |
 | --- | --- | --- |
 | **Contributions** — keep building every day | 250 by Dec 31 | **233 / 250** |
 | **Stars** — earn my first stars on GitHub | 5 stars | **0 / 5** |
 | **Followers** — grow the people following my work | 5 followers | **1 / 5** |
 | **December streak** — code every day until Dec 31 | Daily to Dec 31 | **0-day streak** |
-| **Blog articles** — publish on টেককথা ও টিপস | 15 by Dec 31 | **13 / 15** |
+| **Blog articles** — publish on টেককথা ও টিপস | 15 by Dec 31 | **16 / 15** |
 <!-- GOALS-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
@@ -126,8 +126,8 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 | Stat | Value |
 | --- | --- |
-| **Total Contributions** | **233** (Dec 7, 2025 - Dec 6, 2026) — 48 active days, best day 20 on Apr 11 |
-| **Current Streak** | **0 days** (Dec 6) |
+| **Total Contributions** | **233** (Dec 7, 2025 - Dec 7, 2026) — 48 active days, best day 20 on Apr 11 |
+| **Current Streak** | **0 days** (Dec 7) |
 | **Longest Streak** | **4 days** |
 | **Public Repositories** | **19** |
 | **Followers / Following** | **1 / 1** |
