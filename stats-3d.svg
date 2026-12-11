@@ -15,14 +15,14 @@
   </style>
   <rect width="1200" height="470" rx="24" fill="#0f172a"/>
   <text x="600" y="50" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">GitHub Analytics</text>
-  <text x="600" y="78" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#94a3b8">371 contributions  •  52 active days  •  19 public repos</text>
+  <text x="600" y="78" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#94a3b8">412 contributions  •  53 active days  •  19 public repos</text>
   <g class="float">
     <rect x="60" y="110" width="340" height="150" rx="18" fill="#000" opacity="0.45"/>
     <rect x="55" y="105" width="340" height="150" rx="18" fill="url(#cardbg)" stroke="#2563eb" stroke-width="2"/>
-    <text x="225" y="155" font-family="Arial, sans-serif" font-size="44" font-weight="bold" text-anchor="middle" fill="#ffffff">371</text>
+    <text x="225" y="155" font-family="Arial, sans-serif" font-size="44" font-weight="bold" text-anchor="middle" fill="#ffffff">412</text>
     <text x="225" y="190" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#94a3b8">Total Contributions</text>
-    <text x="225" y="220" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#22c55e">Streak: 4 days</text>
-    <text x="225" y="242" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#22c55e">Longest: 4 days</text>
+    <text x="225" y="220" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#22c55e">Streak: 5 days</text>
+    <text x="225" y="242" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#22c55e">Longest: 5 days</text>
   </g>
   <g class="float2">
     <rect x="430" y="110" width="340" height="150" rx="18" fill="#000" opacity="0.45"/>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
   <rect width="1200" height="380" rx="24" fill="#0f172a"/>
   <text x="600" y="48" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#ffffff">Monthly Contributions</text>
-  <text x="600" y="74" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#94a3b8">Jan 2026 – Dec 2026  •  371 contributions in the last 12 months</text>
+  <text x="600" y="74" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#94a3b8">Jan 2026 – Dec 2026  •  412 contributions in the last 12 months</text>
   <g font-family="Arial, sans-serif" text-anchor="middle">
     <rect x="80" y="320" width="64" height="0" rx="8" fill="#22c55e">
       <animate attributeName="y" from="320" to="320" dur="1s" fill="freeze"/>
@@ -19,51 +19,51 @@
     <text x="202" y="348" font-size="16" fill="#94a3b8">Feb</text>
   </g>
   <g font-family="Arial, sans-serif" text-anchor="middle">
-    <rect x="260" y="320" width="64" height="32" rx="8" fill="#22c55e">
-      <animate attributeName="y" from="320" to="288" dur="1s" fill="freeze"/>
-      <animate attributeName="height" from="0" to="32" dur="1s" fill="freeze"/>
-    </rect>
-    <text x="292" y="278" font-size="18" font-weight="bold" fill="#ffffff">27</text>
-    <text x="292" y="348" font-size="16" fill="#94a3b8">Mar</text>
-  </g>
-  <g font-family="Arial, sans-serif" text-anchor="middle">
-    <rect x="350" y="320" width="64" height="44" rx="8" fill="#22c55e">
-      <animate attributeName="y" from="320" to="276" dur="1s" fill="freeze"/>
-      <animate attributeName="height" from="0" to="44" dur="1s" fill="freeze"/>
-    </rect>
-    <text x="382" y="266" font-size="18" font-weight="bold" fill="#ffffff">37</text>
-    <text x="382" y="348" font-size="16" fill="#94a3b8">Apr</text>
-  </g>
-  <g font-family="Arial, sans-serif" text-anchor="middle">
-    <rect x="440" y="320" width="64" height="28" rx="8" fill="#22c55e">
-      <animate attributeName="y" from="320" to="292" dur="1s" fill="freeze"/>
-      <animate attributeName="height" from="0" to="28" dur="1s" fill="freeze"/>
-    </rect>
-    <text x="472" y="282" font-size="18" font-weight="bold" fill="#ffffff">24</text>
-    <text x="472" y="348" font-size="16" fill="#94a3b8">May</text>
-  </g>
-  <g font-family="Arial, sans-serif" text-anchor="middle">
-    <rect x="530" y="320" width="64" height="31" rx="8" fill="#22c55e">
-      <animate attributeName="y" from="320" to="289" dur="1s" fill="freeze"/>
-      <animate attributeName="height" from="0" to="31" dur="1s" fill="freeze"/>
-    </rect>
-    <text x="562" y="279" font-size="18" font-weight="bold" fill="#ffffff">26</text>
-    <text x="562" y="348" font-size="16" fill="#94a3b8">Jun</text>
-  </g>
-  <g font-family="Arial, sans-serif" text-anchor="middle">
-    <rect x="620" y="320" width="64" height="26" rx="8" fill="#22c55e">
+    <rect x="260" y="320" width="64" height="26" rx="8" fill="#22c55e">
       <animate attributeName="y" from="320" to="294" dur="1s" fill="freeze"/>
       <animate attributeName="height" from="0" to="26" dur="1s" fill="freeze"/>
     </rect>
-    <text x="652" y="284" font-size="18" font-weight="bold" fill="#ffffff">22</text>
+    <text x="292" y="284" font-size="18" font-weight="bold" fill="#ffffff">27</text>
+    <text x="292" y="348" font-size="16" fill="#94a3b8">Mar</text>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="350" y="320" width="64" height="35" rx="8" fill="#22c55e">
+      <animate attributeName="y" from="320" to="285" dur="1s" fill="freeze"/>
+      <animate attributeName="height" from="0" to="35" dur="1s" fill="freeze"/>
+    </rect>
+    <text x="382" y="275" font-size="18" font-weight="bold" fill="#ffffff">37</text>
+    <text x="382" y="348" font-size="16" fill="#94a3b8">Apr</text>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="440" y="320" width="64" height="23" rx="8" fill="#22c55e">
+      <animate attributeName="y" from="320" to="297" dur="1s" fill="freeze"/>
+      <animate attributeName="height" from="0" to="23" dur="1s" fill="freeze"/>
+    </rect>
+    <text x="472" y="287" font-size="18" font-weight="bold" fill="#ffffff">24</text>
+    <text x="472" y="348" font-size="16" fill="#94a3b8">May</text>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="530" y="320" width="64" height="25" rx="8" fill="#22c55e">
+      <animate attributeName="y" from="320" to="295" dur="1s" fill="freeze"/>
+      <animate attributeName="height" from="0" to="25" dur="1s" fill="freeze"/>
+    </rect>
+    <text x="562" y="285" font-size="18" font-weight="bold" fill="#ffffff">26</text>
+    <text x="562" y="348" font-size="16" fill="#94a3b8">Jun</text>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="620" y="320" width="64" height="21" rx="8" fill="#22c55e">
+      <animate attributeName="y" from="320" to="299" dur="1s" fill="freeze"/>
+      <animate attributeName="height" from="0" to="21" dur="1s" fill="freeze"/>
+    </rect>
+    <text x="652" y="289" font-size="18" font-weight="bold" fill="#ffffff">22</text>
     <text x="652" y="348" font-size="16" fill="#94a3b8">Jul</text>
   </g>
   <g font-family="Arial, sans-serif" text-anchor="middle">
-    <rect x="710" y="320" width="64" height="8" rx="8" fill="#22c55e">
-      <animate attributeName="y" from="320" to="312" dur="1s" fill="freeze"/>
-      <animate attributeName="height" from="0" to="8" dur="1s" fill="freeze"/>
+    <rect x="710" y="320" width="64" height="7" rx="8" fill="#22c55e">
+      <animate attributeName="y" from="320" to="313" dur="1s" fill="freeze"/>
+      <animate attributeName="height" from="0" to="7" dur="1s" fill="freeze"/>
     </rect>
-    <text x="742" y="302" font-size="18" font-weight="bold" fill="#ffffff">7</text>
+    <text x="742" y="303" font-size="18" font-weight="bold" fill="#ffffff">7</text>
     <text x="742" y="348" font-size="16" fill="#94a3b8">Aug</text>
   </g>
   <g font-family="Arial, sans-serif" text-anchor="middle">
@@ -75,19 +75,19 @@
     <text x="832" y="348" font-size="16" fill="#94a3b8">Sep</text>
   </g>
   <g font-family="Arial, sans-serif" text-anchor="middle">
-    <rect x="890" y="320" width="64" height="34" rx="8" fill="#22c55e">
-      <animate attributeName="y" from="320" to="286" dur="1s" fill="freeze"/>
-      <animate attributeName="height" from="0" to="34" dur="1s" fill="freeze"/>
+    <rect x="890" y="320" width="64" height="28" rx="8" fill="#22c55e">
+      <animate attributeName="y" from="320" to="292" dur="1s" fill="freeze"/>
+      <animate attributeName="height" from="0" to="28" dur="1s" fill="freeze"/>
     </rect>
-    <text x="922" y="276" font-size="18" font-weight="bold" fill="#ffffff">29</text>
+    <text x="922" y="282" font-size="18" font-weight="bold" fill="#ffffff">29</text>
     <text x="922" y="348" font-size="16" fill="#94a3b8">Oct</text>
   </g>
   <g font-family="Arial, sans-serif" text-anchor="middle">
-    <rect x="980" y="320" width="64" height="36" rx="8" fill="#22c55e">
-      <animate attributeName="y" from="320" to="284" dur="1s" fill="freeze"/>
-      <animate attributeName="height" from="0" to="36" dur="1s" fill="freeze"/>
+    <rect x="980" y="320" width="64" height="29" rx="8" fill="#22c55e">
+      <animate attributeName="y" from="320" to="291" dur="1s" fill="freeze"/>
+      <animate attributeName="height" from="0" to="29" dur="1s" fill="freeze"/>
     </rect>
-    <text x="1012" y="274" font-size="18" font-weight="bold" fill="#ffffff">30</text>
+    <text x="1012" y="281" font-size="18" font-weight="bold" fill="#ffffff">30</text>
     <text x="1012" y="348" font-size="16" fill="#94a3b8">Nov</text>
   </g>
   <g font-family="Arial, sans-serif" text-anchor="middle">
@@ -95,7 +95,7 @@
       <animate attributeName="y" from="320" to="120" dur="1s" fill="freeze"/>
       <animate attributeName="height" from="0" to="200" dur="1s" fill="freeze"/>
     </rect>
-    <text x="1102" y="110" font-size="18" font-weight="bold" fill="#ffffff">169</text>
+    <text x="1102" y="110" font-size="18" font-weight="bold" fill="#ffffff">210</text>
     <text x="1102" y="348" font-size="16" fill="#94a3b8">Dec</text>
   </g>
   <line x1="60" y1="320" x2="1140" y2="320" stroke="#334155" stroke-width="2"/>
