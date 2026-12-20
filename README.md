@@ -46,9 +46,9 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 - 💬 **Ask me about:** IT Support, CRM, administration, CV builders and practical web tools
 <!-- BLOG-LATEST-START -->
 - 📝 **Latest on the blog:**
-  - [Gemini Live 1: এখন কথা বলা আরও স্বাভাবিক, ৭০-এর বেশি ভাষায়](https://istiakblog.vercel.app/) — Dec 18, 2026
-  - [Seedance 2.6: ৩০ সেকেন্ডের AI ভিডিও এখন 4K-তে, শব্দসহ](https://istiakblog.vercel.app/) — Dec 18, 2026
-  - [Android tap to share: দুই ফোন ঠেকালেই ছবি পাঠানো যাবে](https://istiakblog.vercel.app/) — Dec 18, 2026
+  - [Claude Quick Write: মুখে বললেই যেকোনো অ্যাপে লেখা, ফ্রি প্ল্যানেও](https://istiakblog.vercel.app/) — Dec 19, 2026
+  - [ArcadeDB: এক ডাটাবেসেই গ্রাফ, ডকুমেন্ট আর সার্চ, সম্পূর্ণ ফ্রি](https://istiakblog.vercel.app/) — Dec 19, 2026
+  - [OnePlus Turbo 7: ১০,০০০mAh ব্যাটারি আর Snapdragon 8 Gen 5 চিপসেট](https://istiakblog.vercel.app/) — Dec 19, 2026
 <!-- BLOG-LATEST-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
@@ -58,13 +58,13 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 Targets for the end of 2026 — these are goals I am working towards, not things I have already done. Progress is updated automatically every day.
 
 <!-- GOALS-START -->
-| Goal | Target | Progress (Dec 19, 2026) |
+| Goal | Target | Progress (Dec 20, 2026) |
 | --- | --- | --- |
-| **Contributions** — keep building every day | 250 by Dec 31 | **579 / 250** |
+| **Contributions** — keep building every day | 250 by Dec 31 | **581 / 250** |
 | **Stars** — earn my first stars on GitHub | 5 stars | **0 / 5** |
 | **Followers** — grow the people following my work | 5 followers | **1 / 5** |
 | **December streak** — code every day until Dec 31 | Daily to Dec 31 | **0-day streak** |
-| **Blog articles** — publish on টেককথা ও টিপস | 15 by Dec 31 | **52 / 15** |
+| **Blog articles** — publish on টেককথা ও টিপস | 15 by Dec 31 | **55 / 15** |
 <!-- GOALS-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
@@ -120,15 +120,15 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="#"><img src="section-stats.svg" alt="GitHub Stats" width="100%" /></a>
 
-<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 579 contributions, 19 repos" width="100%" /></a>
+<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 581 contributions, 19 repos" width="100%" /></a>
 
-<a href="#"><img src="snake.svg" alt="Contribution Snake - 579 total contributions" width="100%" /></a>
+<a href="#"><img src="snake.svg" alt="Contribution Snake - 581 total contributions" width="100%" /></a>
 
 | Stat | Value |
 | --- | --- |
-| **Total Contributions** | **579** (Dec 14, 2025 - Dec 19, 2026) — 60 active days, best day 87 on Dec 7 |
-| **Current Streak** | **0 days** (Dec 19) |
-| **Longest Streak** | **12 days** |
+| **Total Contributions** | **581** (Dec 21, 2025 - Dec 20, 2026) — 61 active days, best day 87 on Dec 7 |
+| **Current Streak** | **0 days** (Dec 20) |
+| **Longest Streak** | **13 days** |
 | **Public Repositories** | **19** |
 | **Followers / Following** | **1 / 1** |
 
@@ -138,7 +138,7 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 | Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Contributions** | 0 | 0 | 27 | 37 | 24 | 26 | 22 | 7 | 0 | 29 | 30 | 377 |
+| **Contributions** | 0 | 0 | 27 | 37 | 24 | 26 | 22 | 7 | 0 | 29 | 30 | 379 |
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
