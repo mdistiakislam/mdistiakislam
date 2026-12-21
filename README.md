@@ -46,9 +46,9 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 - 💬 **Ask me about:** IT Support, CRM, administration, CV builders and practical web tools
 <!-- BLOG-LATEST-START -->
 - 📝 **Latest on the blog:**
-  - [Claude Quick Write: মুখে বললেই যেকোনো অ্যাপে লেখা, ফ্রি প্ল্যানেও](https://istiakblog.vercel.app/) — Dec 19, 2026
-  - [ArcadeDB: এক ডাটাবেসেই গ্রাফ, ডকুমেন্ট আর সার্চ, সম্পূর্ণ ফ্রি](https://istiakblog.vercel.app/) — Dec 19, 2026
-  - [OnePlus Turbo 7: ১০,০০০mAh ব্যাটারি আর Snapdragon 8 Gen 5 চিপসেট](https://istiakblog.vercel.app/) — Dec 19, 2026
+  - [Helio 23: বাংলাদেশে দাম ১৭,৪৯৯ টাকা, ৬০০০mAh ব্যাটারি আর যা যা আছে](https://istiakblog.vercel.app/) — Dec 21, 2026
+  - [GPT-Live-1.2: ChatGPT এখন ক্যামেরা দেখে কথা বলবে, কোন প্ল্যানে পাওয়া যাবে](https://istiakblog.vercel.app/) — Dec 21, 2026
+  - [NOMA IntelliFlow: ঘরের বাতাসের ধুলো আর PM2.5 মাপবে নিজেই](https://istiakblog.vercel.app/) — Dec 20, 2026
 <!-- BLOG-LATEST-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
@@ -58,13 +58,13 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 Targets for the end of 2026 — these are goals I am working towards, not things I have already done. Progress is updated automatically every day.
 
 <!-- GOALS-START -->
-| Goal | Target | Progress (Dec 20, 2026) |
+| Goal | Target | Progress (Dec 21, 2026) |
 | --- | --- | --- |
 | **Contributions** — keep building every day | 250 by Dec 31 | **581 / 250** |
 | **Stars** — earn my first stars on GitHub | 5 stars | **0 / 5** |
 | **Followers** — grow the people following my work | 5 followers | **1 / 5** |
 | **December streak** — code every day until Dec 31 | Daily to Dec 31 | **0-day streak** |
-| **Blog articles** — publish on টেককথা ও টিপস | 15 by Dec 31 | **55 / 15** |
+| **Blog articles** — publish on টেককথা ও টিপস | 15 by Dec 31 | **59 / 15** |
 <!-- GOALS-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
@@ -126,8 +126,8 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 | Stat | Value |
 | --- | --- |
-| **Total Contributions** | **581** (Dec 21, 2025 - Dec 20, 2026) — 61 active days, best day 87 on Dec 7 |
-| **Current Streak** | **0 days** (Dec 20) |
+| **Total Contributions** | **581** (Dec 21, 2025 - Dec 21, 2026) — 61 active days, best day 87 on Dec 7 |
+| **Current Streak** | **0 days** (Dec 21) |
 | **Longest Streak** | **13 days** |
 | **Public Repositories** | **19** |
 | **Followers / Following** | **1 / 1** |
