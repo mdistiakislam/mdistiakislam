@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/mdistiakislam">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=ffffff&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Md+Istiak+Islam+%F0%9F%91%8B;IT+Support+Specialist+%7C+CRM+%26+Admin;Building+practical+tools+for+real+people;CV+Builders+%E2%80%A2+QR+Tools+%E2%80%A2+Chat+%E2%80%A2+Focus+Tools;Simple+tech%2C+that+just+works" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=ffffff&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Md+Istiak+Islam+%F0%9F%91%8B;IT+Support+Specialist+at+JBDIT;Everyday+tools+via+vibe+coding+%26+research;Motamot+%E2%80%A2+QuizBari+%E2%80%A2+Attendance+%E2%80%A2+JobLine;Simple+tech+that+just+works" alt="Typing SVG" />
   </a>
 </p>
 
@@ -10,6 +10,7 @@
   <a href="https://istiakislam.pro.bd/"><img src="https://img.shields.io/badge/Website-istiakislam.pro.bd-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
   <a href="https://istiakblog.vercel.app/"><img src="https://img.shields.io/badge/Blog-%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A6%95%E0%A6%A5%E0%A6%BE_%E0%A6%93_%E0%A6%9F%E0%A6%BF%E0%A6%AA%E0%A6%B8-16A34A?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog" /></a>
   <a href="https://www.facebook.com/hireistiak"><img src="https://img.shields.io/badge/Facebook-Hello_Istiak-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.linkedin.com/in/mdistiakislam"><img src="https://img.shields.io/badge/LinkedIn-mdistiakislam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:hireistiak@gmail.com"><img src="https://img.shields.io/badge/Email-hireistiak@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=mdistiakislam&label=Profile%20views&color=2563EB&style=for-the-badge" alt="Profile views" />
 </p>
@@ -22,18 +23,17 @@
 
 <a href="#"><img src="section-about.svg" alt="About Me" width="100%" /></a>
 
-I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, Bangladesh**, working at **JBDIT**.
+I'm **Md Istiak Islam**, an **IT Support Specialist at JBDIT** (since **17 February 2024**) from **Rajshahi, Bangladesh**. I handle technical support, computer troubleshooting, CRM and day-to-day administration and operations.
 
 > Versatile IT & Ops pro skilled in tech support, CRM, and admin. Driven to fuel growth via technology.
 
 - 👨‍💻 **IT Support, CRM, administration and operations** — I solve real problems, not just tickets
-- 🛠️ I build **practical web tools** people can use in a minute — CV builders, QR tools, chat, focus timers and job portals
+- 🛠️ I am **not a professional web developer**. I build **everyday tools people actually need** through **vibe coding and research**, as practice to learn how technologies work
+- 🚀 Live systems from that practice: [Motamot](https://সার্ভে.পাতা.বাংলা/) (Bangla survey platform), [QuizBari](https://quizbari.vercel.app/) (free MCQ exams), [Attendance Management System](https://freeams.vercel.app/), [JobLine](https://bdjobline.vercel.app/) (free job portal), [FAST CV](https://fastcv.pro.bd/) and [Smart Dr. Queue](https://hlwdoctor.vercel.app/) — 15+ live websites and 20+ public repositories in total
 - ✍️ I write **Bengali tech tips** on [টেককথা ও টিপস](https://istiakblog.vercel.app/) and share them daily on my Facebook Page [Hello Istiak](https://www.facebook.com/hireistiak)
-- 🏢 At JBDIT, I work on **Education Management Software** for Bangladesh
+- 🎓 **Bachelor of Arts**, National University — graduated 2024
 - 🎯 My focus: **simple, useful and fast** — if it needs a manual, it is not finished yet
-- 📍 Rajshahi, Bangladesh • 🌐 [istiakislam.pro.bd](https://istiakislam.pro.bd/)
-
----
+- 📍 Rajshahi, Bangladesh • 🌐 [istiakislam.pro.bd](https://istiakislam.pro.bd/) • 💼 [LinkedIn](https://www.linkedin.com/in/mdistiakislam)
 
 ---
 
@@ -42,45 +42,30 @@ I'm **Md Istiak Islam**, a versatile **IT & Ops professional** from **Rajshahi, 
 <a href="#"><img src="section-now.svg" alt="Now and Latest" width="100%" /></a>
 
 - 🌱 **Right now:** Publishing Bengali tech tips every day on [টেককথা ও টিপস](https://istiakblog.vercel.app/) and on my Facebook Page [Hello Istiak](https://www.facebook.com/hireistiak)
-- 🔭 **Working on:** Education Management Software at JBDIT, and fast, free web tools — CVs, QR codes, chat and focus apps
-- 💬 **Ask me about:** IT Support, CRM, administration, CV builders and practical web tools
+- 🔭 **Working on:** [Motamot](https://সার্ভে.পাতা.বাংলা/) and [QuizBari](https://quizbari.vercel.app/), and practical everyday tools built through vibe coding and research
+- 💬 **Ask me about:** IT Support, CRM, administration, online safety and practical everyday tools
 <!-- BLOG-LATEST-START -->
 - 📝 **Latest on the blog:**
+  - [Freenet 1.0: সার্ভার ছাড়াই চলবে ওয়েব অ্যাপ, এলো নতুন ডিসেন্ট্রালাইজড ওয়েব](https://istiakblog.vercel.app/) — Dec 26, 2026
   - [Oppo A7 Ultra: ১২,০০০mAh ব্যাটারি নিয়ে চীনে এলো নতুন ফোন](https://istiakblog.vercel.app/) — Dec 26, 2026
   - [ChatGPT দিয়ে শব্দ তৈরি: লিখলেই সাউন্ড এফেক্ট, আবহ আর মিউজিক](https://istiakblog.vercel.app/) — Dec 25, 2026
-  - [WhatsApp মেসেজ শিডিউল করার নিয়ম: চ্যাট বারেই আসছে নতুন শর্টকাট বাটন](https://istiakblog.vercel.app/) — Dec 25, 2026
 <!-- BLOG-LATEST-END -->
-
-<a href="#"><img src="divider.svg" alt="" width="100%" /></a>
-
-<a href="#"><img src="section-goals.svg" alt="2026 Goals" width="100%" /></a>
-
-Targets for the end of 2026 — these are goals I am working towards, not things I have already done. Progress is updated automatically every day.
-
-<!-- GOALS-START -->
-| Goal | Target | Progress (Dec 26, 2026) |
-| --- | --- | --- |
-| **Contributions** — keep building every day | 250 by Dec 31 | **622 / 250** |
-| **Stars** — earn my first stars on GitHub | 5 stars | **0 / 5** |
-| **Followers** — grow the people following my work | 5 followers | **1 / 5** |
-| **December streak** — code every day until Dec 31 | Daily to Dec 31 | **0-day streak** |
-| **Blog articles** — publish on টেককথা ও টিপস | 15 by Dec 31 | **74 / 15** |
-<!-- GOALS-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
 <a href="#"><img src="section-tech.svg" alt="Tech Stack" width="100%" /></a>
 
-My 19 public repositories are built mainly with **HTML, TypeScript and JavaScript** — 12 repos in HTML, 5 in TypeScript and 1 in JavaScript. I build fast, practical web tools that work without a manual.
+My 20+ public repositories are built mainly with **HTML, TypeScript and JavaScript**. These are everyday tools built through vibe coding and research, as practice to learn how the technologies work — simple, fast and usable without a manual.
 
 <a href="#"><img src="sub-languages.svg" alt="Languages and Markup" width="100%" /></a>
 
 | Skill | Level | What I use it for |
 | --- | --- | --- |
-| **HTML5** | ⭐⭐⭐⭐⭐ Main language — 12 repos | CV builders, job portals, chat, focus tools, client websites |
+| **HTML5** | ⭐⭐⭐⭐⭐ Main language — 15 repos | Motamot, QuizBari, FAST CV, JobLine and client websites |
 | **CSS3** | ⭐⭐⭐⭐ | Clean, mobile-responsive design for every tool and site |
-| **JavaScript** | ⭐⭐⭐⭐ | Interactive tools — Fast-Cv, typing test, QR and barcode generator |
-| **TypeScript** | ⭐⭐⭐⭐ — 5 repos | Qr-Generator-Pro, Education Management Software, Istiak_Website |
+| **JavaScript** | ⭐⭐⭐⭐ | Interactive systems — attendance, typing test, QR and barcode tools |
+| **TypeScript** | ⭐⭐⭐⭐ — 6 repos | Qr-Generator-Pro, client websites, Rajshahi Court College site |
+| **Python** | ⭐⭐⭐ — 1 repo | The automation script that keeps this profile updated every day |
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -91,10 +76,11 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 | Tool | What I use it for |
 | --- | --- |
-| **Git & GitHub** | Version control and publishing all 19 projects, live on GitHub Pages |
+| **Git & GitHub** | Version control and publishing 20+ projects, several live on GitHub Pages |
 | **VS Code** | My daily editor for HTML, CSS, JavaScript and TypeScript |
-| **Firebase** | Firestore database and Authentication for my personal blog and admin dashboard |
-| **Vercel** | Hosting my Bengali tech blog — [টেককথা ও টিপস](https://istiakblog.vercel.app/) |
+| **Firebase** | Firestore and Authentication behind Motamot, QuizBari, JobLine and my blog |
+| **Supabase** | Database and auth for the Data Collector system |
+| **Vercel** | Hosting my blog [টেককথা ও টিপস](https://istiakblog.vercel.app/) and live systems like QuizBari, JobLine and FAST CV |
 | **Blogger** | My story blog [Amin's Story](https://aminstory0.blogspot.com/) and custom themes |
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
@@ -112,7 +98,7 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 | **CRM** | Managing customers, records and follow-ups |
 | **Administration & Operations** | Daily office operations, documentation and coordination |
 | **Problem Solving** | Breaking a problem down first, then writing the code |
-| **Web Development** | Building the tools above — CVs, QR codes, chat, focus timers, job portals |
+| **Vibe coding & research practice** | Building everyday tools to learn how technologies work — surveys, MCQ exams, attendance, job portal, CV builder |
 
 ---
 
@@ -120,7 +106,7 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="#"><img src="section-stats.svg" alt="GitHub Stats" width="100%" /></a>
 
-<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 622 contributions, 19 repos" width="100%" /></a>
+<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 622 contributions, 22 repos" width="100%" /></a>
 
 <a href="#"><img src="snake.svg" alt="Contribution Snake - 622 total contributions" width="100%" /></a>
 
@@ -129,7 +115,7 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 | **Total Contributions** | **622** (Dec 21, 2025 - Dec 26, 2026) — 63 active days, best day 87 on Dec 7 |
 | **Current Streak** | **0 days** (Dec 26) |
 | **Longest Streak** | **13 days** |
-| **Public Repositories** | **19** |
+| **Public Repositories** | **22** |
 | **Followers / Following** | **1 / 1** |
 
 <a href="#"><img src="sub-monthly.svg" alt="Monthly Contributions" width="100%" /></a>
@@ -146,9 +132,9 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="#"><img src="sub-mostused.svg" alt="Most Used Languages" width="100%" /></a>
 
-![HTML](https://img.shields.io/badge/HTML-12_repos-E34F26?style=flat-square&logo=html5&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5_repos-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-1_repo-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-15_repos-E34F26?style=flat-square&logo=html5&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-6_repos-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1_repo-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ---
 
@@ -156,18 +142,20 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 <a href="#"><img src="section-projects.svg" alt="Featured Projects" width="100%" /></a>
 
+Six live systems, built through vibe coding and research as practice. Click a card to open the live site.
+
 <table>
   <tr>
-    <td><a href="https://github.com/mdistiakislam/Fast-Cv"><img src="project-fastcv.svg" alt="Fast-Cv" width="100%" /></a></td>
-    <td><a href="https://github.com/mdistiakislam/Tithi-s-Henna-Artwork"><img src="project-tithi.svg" alt="Tithi-s-Henna-Artwork" width="100%" /></a></td>
+    <td><a href="https://সার্ভে.পাতা.বাংলা/"><img src="project-motamot.svg" alt="Motamot - Bangla survey platform" width="100%" /></a></td>
+    <td><a href="https://quizbari.vercel.app/"><img src="project-quizbari.svg" alt="QuizBari - free MCQ exams" width="100%" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/mdistiakislam/Qr-Generator-Pro"><img src="project-qr.svg" alt="Qr-Generator-Pro" width="100%" /></a></td>
-    <td><a href="https://github.com/mdistiakislam/Typing-Speed-Test"><img src="project-typing.svg" alt="Typing-Speed-Test" width="100%" /></a></td>
+    <td><a href="https://freeams.vercel.app/"><img src="project-attendance.svg" alt="Attendance Management System" width="100%" /></a></td>
+    <td><a href="https://bdjobline.vercel.app/"><img src="project-jobline.svg" alt="JobLine - free job portal" width="100%" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/mdistiakislam/FocusFlow"><img src="project-focusflow.svg" alt="FocusFlow" width="100%" /></a></td>
-    <td><a href="https://github.com/mdistiakislam/Education-Management-Software"><img src="project-ems.svg" alt="Education-Management-Software" width="100%" /></a></td>
+    <td><a href="https://fastcv.pro.bd/"><img src="project-fastcv.svg" alt="FAST CV" width="100%" /></a></td>
+    <td><a href="https://hlwdoctor.vercel.app/"><img src="project-smartdrqueue.svg" alt="Smart Dr. Queue" width="100%" /></a></td>
   </tr>
 </table>
 
@@ -179,17 +167,16 @@ My 19 public repositories are built mainly with **HTML, TypeScript and JavaScrip
 
 | Project | What it is | Live demo |
 | --- | --- | --- |
-| **[portfolio](https://github.com/mdistiakislam/portfolio)** | My personal portfolio site | [Live](https://mdistiakislam.github.io/portfolio/) |
-| **[ATS-CV-Builder-Pro](https://github.com/mdistiakislam/ATS-CV-Builder-Pro)** | ATS-friendly CV in a few steps | [Live](https://mdistiakislam.github.io/ATS-CV-Builder-Pro/) |
-| **[Fast-Talk](https://github.com/mdistiakislam/Fast-Talk)** | Instant and fast private chat platform | [Live](https://mdistiakislam.github.io/Fast-Talk/) |
-| **[see](https://github.com/mdistiakislam/see)** | Website for Selim English Education | [Live](https://mdistiakislam.github.io/see/) |
-| **[Job-Portal](https://github.com/mdistiakislam/Job-Portal)** | Job portal | [Live](https://mdistiakislam.github.io/Job-Portal/) |
-| **[Job-Circuler-Portal-](https://github.com/mdistiakislam/Job-Circuler-Portal-)** | Job circular portal | [Live](https://mdistiakislam.github.io/Job-Circuler-Portal-/) |
+| **Data Collector** | Identification data collection with QR, ID cards and role-based users | [Live](https://youridinfo.vercel.app/) |
+| **[Rajshahi Court College](https://github.com/mdistiakislam/test)** | College website with full admin editing | [Live](https://mdistiakislam.github.io/test/) |
+| **[Tithi's Henna Artwork](https://github.com/mdistiakislam/Tithi-s-Henna-Artwork)** | Organic henna and bridal mehndi, Rajshahi home service | [Live](https://mdistiakislam.github.io/Tithi-s-Henna-Artwork/) |
+| **[Selim English Education](https://github.com/mdistiakislam/see)** | Online bookstore and 3D bookshelf for Md. Selim Aktar | [Live](https://mdistiakislam.github.io/see/) |
+| **[Qr-Generator-Pro](https://github.com/mdistiakislam/Qr-Generator-Pro)** | Free QR code and barcode generator | [Live](https://mdistiakislam.github.io/Qr-Generator-Pro/) |
+| **[FocusFlow](https://github.com/mdistiakislam/FocusFlow)** | Focus and productivity timer | [Live](https://mdistiakislam.github.io/FocusFlow/) |
+| **[Typing-Speed-Test](https://github.com/mdistiakislam/Typing-Speed-Test)** | Typing speed test tool | [Live](https://mdistiakislam.github.io/Typing-Speed-Test/) |
 | **[Writing-Hub](https://github.com/mdistiakislam/Writing-Hub)** | Writing tool | [Live](https://mdistiakislam.github.io/Writing-Hub/) |
 | **[Exe-Download](https://github.com/mdistiakislam/Exe-Download)** | Software download tool | [Live](https://mdistiakislam.github.io/Exe-Download/) |
-| **[Istiak_Website](https://github.com/mdistiakislam/Istiak_Website)** | My personal site | [Live](https://mdistiakislam.github.io/Istiak_Website/) |
-| **[exe.pro.bd](https://github.com/mdistiakislam/exe.pro.bd)** | My personal site | [Live](https://mdistiakislam.github.io/exe.pro.bd/) |
-
+| **[portfolio](https://github.com/mdistiakislam/portfolio)** | My personal portfolio site | [Live](https://istiakislam.pro.bd/) |
 ---
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
@@ -212,11 +199,11 @@ Real websites I built for real people in Rajshahi:
 <table>
   <tr>
     <td><b>📝 Bengali tech tips every day</b><br/>Productivity, online safety, phone and computer care — on <a href="https://istiakblog.vercel.app/">টেককথা ও টিপস</a> and <a href="https://www.facebook.com/hireistiak">Hello Istiak</a></td>
-    <td><b>🛡️ Online safety</b><br/>Spotting scams, safe passwords, what to do if an account is hacked</td>
+    <td><b>🗳️ Motamot &amp; QuizBari</b><br/>Bangla surveys at <a href="https://সার্ভে.পাতা.বাংলা/">সার্ভে.পাতা.বাংলা</a> and free MCQ exams at <a href="https://quizbari.vercel.app/">QuizBari</a></td>
   </tr>
   <tr>
-    <td><b>⚡ Productivity</b><br/>Focus, morning routines, organising files, Pomodoro</td>
-    <td><b>💻 Fast, free tools</b><br/>CVs, QR codes, chat and focus apps that work without a manual</td>
+    <td><b>🛡️ Online safety</b><br/>Spotting scams, safe passwords, what to do if an account is hacked</td>
+    <td><b>💻 Practical everyday tools</b><br/>Attendance, job portal, CV builder and doctor queue — built through vibe coding and research</td>
   </tr>
 </table>
 
@@ -230,6 +217,7 @@ Real websites I built for real people in Rajshahi:
   <a href="https://istiakislam.pro.bd/"><img src="https://img.shields.io/badge/Website-istiakislam.pro.bd-2563EB?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
   <a href="https://istiakblog.vercel.app/"><img src="https://img.shields.io/badge/Blog-istiakblog.vercel.app-16A34A?style=flat-square&logo=blogger&logoColor=white" alt="Blog" /></a>
   <a href="https://www.facebook.com/hireistiak"><img src="https://img.shields.io/badge/Facebook-Hello_Istiak-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.linkedin.com/in/mdistiakislam"><img src="https://img.shields.io/badge/LinkedIn-mdistiakislam-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:hireistiak@gmail.com"><img src="https://img.shields.io/badge/Gmail-hireistiak@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
