@@ -10,6 +10,7 @@
   <a href="https://istiakislam.pro.bd/"><img src="https://img.shields.io/badge/Website-istiakislam.pro.bd-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
   <a href="https://istiakblog.vercel.app/"><img src="https://img.shields.io/badge/Blog-%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A6%95%E0%A6%A5%E0%A6%BE_%E0%A6%93_%E0%A6%9F%E0%A6%BF%E0%A6%AA%E0%A6%B8-16A34A?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog" /></a>
   <a href="https://www.facebook.com/hireistiak"><img src="https://img.shields.io/badge/Facebook-Hello_Istiak-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://x.com/MdIstiakIslam"><img src="https://img.shields.io/badge/X-%40MdIstiakIslam-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.linkedin.com/in/mdistiakislam"><img src="https://img.shields.io/badge/LinkedIn-mdistiakislam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:hireistiak@gmail.com"><img src="https://img.shields.io/badge/Email-hireistiak@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=mdistiakislam&label=Profile%20views&color=2563EB&style=for-the-badge" alt="Profile views" />
