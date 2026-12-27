@@ -47,9 +47,9 @@ I'm **Md Istiak Islam**, an **IT Support Specialist at JBDIT** (since **17 Febru
 - 💬 **Ask me about:** IT Support, CRM, administration, online safety and practical everyday tools
 <!-- BLOG-LATEST-START -->
 - 📝 **Latest on the blog:**
+  - [Samsung HW-Q1000J সাউন্ডবার: নিচ থেকেও শব্দ আসবে, 13.2.4 চ্যানেলের নতুন হোম থিয়েটার](https://istiakblog.vercel.app/) — Dec 27, 2026
+  - [Ling-3.3-flash: MIT লাইসেন্সে এলো খোলা ওজনের নতুন এআই মডেল](https://istiakblog.vercel.app/) — Dec 26, 2026
   - [Freenet 1.0: সার্ভার ছাড়াই চলবে ওয়েব অ্যাপ, এলো নতুন ডিসেন্ট্রালাইজড ওয়েব](https://istiakblog.vercel.app/) — Dec 26, 2026
-  - [Oppo A7 Ultra: ১২,০০০mAh ব্যাটারি নিয়ে চীনে এলো নতুন ফোন](https://istiakblog.vercel.app/) — Dec 26, 2026
-  - [ChatGPT দিয়ে শব্দ তৈরি: লিখলেই সাউন্ড এফেক্ট, আবহ আর মিউজিক](https://istiakblog.vercel.app/) — Dec 25, 2026
 <!-- BLOG-LATEST-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
@@ -107,14 +107,14 @@ My 20+ public repositories are built mainly with **HTML, TypeScript and JavaScri
 
 <a href="#"><img src="section-stats.svg" alt="GitHub Stats" width="100%" /></a>
 
-<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 622 contributions, 22 repos" width="100%" /></a>
+<a href="#"><img src="stats-3d.svg" alt="GitHub Analytics - 629 contributions, 22 repos" width="100%" /></a>
 
-<a href="#"><img src="snake.svg" alt="Contribution Snake - 622 total contributions" width="100%" /></a>
+<a href="#"><img src="snake.svg" alt="Contribution Snake - 629 total contributions" width="100%" /></a>
 
 | Stat | Value |
 | --- | --- |
-| **Total Contributions** | **622** (Dec 21, 2025 - Dec 26, 2026) — 63 active days, best day 87 on Dec 7 |
-| **Current Streak** | **0 days** (Dec 26) |
+| **Total Contributions** | **629** (Dec 28, 2025 - Dec 27, 2026) — 64 active days, best day 87 on Dec 7 |
+| **Current Streak** | **0 days** (Dec 27) |
 | **Longest Streak** | **13 days** |
 | **Public Repositories** | **22** |
 | **Followers / Following** | **1 / 1** |
@@ -125,7 +125,7 @@ My 20+ public repositories are built mainly with **HTML, TypeScript and JavaScri
 
 | Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Contributions** | 0 | 0 | 27 | 37 | 24 | 26 | 22 | 7 | 0 | 29 | 30 | 420 |
+| **Contributions** | 0 | 0 | 27 | 37 | 24 | 26 | 22 | 7 | 0 | 29 | 30 | 427 |
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
