@@ -47,9 +47,9 @@ I'm **Md Istiak Islam**, an **IT Support Specialist at JBDIT** (since **17 Febru
 - 💬 **Ask me about:** IT Support, CRM, administration, online safety and practical everyday tools
 <!-- BLOG-LATEST-START -->
 - 📝 **Latest on the blog:**
-  - [Xiaomi 20000mAh পাওয়ার ব্যাংক 45W Boost: বিল্ট-ইন কেবলসহ নতুন মডেলে যা যা আছে](https://istiakblog.vercel.app/) — Dec 28, 2026
-  - [Datasette Edit - ব্রাউজারেই SQLite ডাটাবেস তৈরি আর এডিট করুন](https://istiakblog.vercel.app/) — Dec 27, 2026
-  - [আইটি সাপোর্ট চাকরি এআই যুগেও বাড়ছে, CompTIA রিপোর্টে যা উঠে এলো](https://istiakblog.vercel.app/) — Dec 27, 2026
+  - [Vivo Y32 5G 8000mAh ব্যাটারি নিয়ে ভারতে লঞ্চ, দাম ও স্পেসিফিকেশন](https://istiakblog.vercel.app/) — Dec 29, 2026
+  - [Pixel ওয়ালপেপার ডাউনলোড ফ্রি: ফোনের ভেতরের ছবির ১৩টি ওয়ালপেপার](https://istiakblog.vercel.app/) — Dec 28, 2026
+  - [Proton Translate বাংলা অনুবাদ ফ্রি: ৭৫ ভাষায় গোপনীয় অনুবাদের নতুন টুল](https://istiakblog.vercel.app/) — Dec 28, 2026
 <!-- BLOG-LATEST-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
@@ -113,8 +113,8 @@ My 20+ public repositories are built mainly with **HTML, TypeScript and JavaScri
 
 | Stat | Value |
 | --- | --- |
-| **Total Contributions** | **650** (Dec 28, 2025 - Dec 28, 2026) — 65 active days, best day 87 on Dec 7 |
-| **Current Streak** | **0 days** (Dec 28) |
+| **Total Contributions** | **650** (Dec 28, 2025 - Dec 29, 2026) — 65 active days, best day 87 on Dec 7 |
+| **Current Streak** | **0 days** (Dec 29) |
 | **Longest Streak** | **13 days** |
 | **Public Repositories** | **22** |
 | **Followers / Following** | **1 / 1** |
