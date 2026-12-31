@@ -47,9 +47,9 @@ I'm **Md Istiak Islam**, an **IT Support Specialist at JBDIT** (since **17 Febru
 - 💬 **Ask me about:** IT Support, CRM, administration, online safety and practical everyday tools
 <!-- BLOG-LATEST-START -->
 - 📝 **Latest on the blog:**
-  - [Google Forms ফাইল আপলোড এখন শেয়ার্ড ড্রাইভেও, টিমের কাজ সহজ](https://istiakblog.vercel.app/) — Dec 30, 2026
-  - [Samsung ডিসেম্বর সিকিউরিটি আপডেট: ৯৭টি ত্রুটি ঠিক, Galaxy A04-এর আপডেট শেষ](https://istiakblog.vercel.app/) — Dec 29, 2026
-  - [WhatsApp মিডিয়া হাব: চ্যাট না খুলেই সাম্প্রতিক ছবি, ভিডিও আর লিংক এক জায়গায়](https://istiakblog.vercel.app/) — Dec 29, 2026
+  - [WhatsApp ডিস্কো বল: নতুন বছর ২০২৭-এ চ্যাটে কনফেত্তি ঝরানোর উপায়](https://istiakblog.vercel.app/) — Dec 31, 2026
+  - [ট্যাপ টু শেয়ার: দুই ফোন ঠেকিয়ে ছবি পাঠানোর নিয়ম](https://istiakblog.vercel.app/) — Dec 30, 2026
+  - [আইটি চাকরির স্কিল ২০২৬: ক্লাউড সবার আগে, Python দ্বিতীয়](https://istiakblog.vercel.app/) — Dec 30, 2026
 <!-- BLOG-LATEST-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
@@ -113,8 +113,8 @@ My 20+ public repositories are built mainly with **HTML, TypeScript and JavaScri
 
 | Stat | Value |
 | --- | --- |
-| **Total Contributions** | **650** (Dec 28, 2025 - Dec 30, 2026) — 65 active days, best day 87 on Dec 7 |
-| **Current Streak** | **0 days** (Dec 30) |
+| **Total Contributions** | **650** (Dec 28, 2025 - Dec 31, 2026) — 65 active days, best day 87 on Dec 7 |
+| **Current Streak** | **0 days** (Dec 31) |
 | **Longest Streak** | **13 days** |
 | **Public Repositories** | **22** |
 | **Followers / Following** | **1 / 1** |
