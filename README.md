@@ -47,9 +47,9 @@ I'm **Md Istiak Islam**, an **IT Support Specialist at JBDIT** (since **17 Febru
 - 💬 **Ask me about:** IT Support, CRM, administration, online safety and practical everyday tools
 <!-- BLOG-LATEST-START -->
 - 📝 **Latest on the blog:**
-  - [WhatsApp ডিস্কো বল: নতুন বছর ২০২৭-এ চ্যাটে কনফেত্তি ঝরানোর উপায়](https://istiakblog.vercel.app/) — Dec 31, 2026
-  - [ট্যাপ টু শেয়ার: দুই ফোন ঠেকিয়ে ছবি পাঠানোর নিয়ম](https://istiakblog.vercel.app/) — Dec 30, 2026
-  - [আইটি চাকরির স্কিল ২০২৬: ক্লাউড সবার আগে, Python দ্বিতীয়](https://istiakblog.vercel.app/) — Dec 30, 2026
+  - [NEIR অবৈধ ফোন শনাক্তকরণ: চলতি ফোন অটো রেজিস্টার, নতুন ফোনে সতর্কতা](https://istiakblog.vercel.app/) — Jan 1, 2027
+  - [Syncfusion ওয়ার্কফ্লো ডিজাইনার: ওয়েব অ্যাপে ছবিতে কাজের ধাপ সাজানোর নতুন টুল](https://istiakblog.vercel.app/) — Dec 31, 2026
+  - [অ্যান্ড্রয়েডে পোস্ট-কোয়ান্টাম নিরাপত্তা: Android ১২ থেকে নিজে নিজেই চালু হবে](https://istiakblog.vercel.app/) — Dec 31, 2026
 <!-- BLOG-LATEST-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
@@ -113,8 +113,8 @@ My 20+ public repositories are built mainly with **HTML, TypeScript and JavaScri
 
 | Stat | Value |
 | --- | --- |
-| **Total Contributions** | **650** (Dec 28, 2025 - Dec 31, 2026) — 65 active days, best day 87 on Dec 7 |
-| **Current Streak** | **0 days** (Dec 31) |
+| **Total Contributions** | **650** (Dec 28, 2025 - Jan 1, 2027) — 65 active days, best day 87 on Dec 7 |
+| **Current Streak** | **0 days** (Jan 1) |
 | **Longest Streak** | **13 days** |
 | **Public Repositories** | **22** |
 | **Followers / Following** | **1 / 1** |
@@ -123,9 +123,9 @@ My 20+ public repositories are built mainly with **HTML, TypeScript and JavaScri
 
 <a href="#"><img src="monthly-chart.svg" alt="Monthly contributions, January to December 2026" width="100%" /></a>
 
-| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| Month | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Jan |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Contributions** | 0 | 0 | 27 | 37 | 24 | 26 | 22 | 7 | 0 | 29 | 30 | 448 |
+| **Contributions** | 0 | 27 | 37 | 24 | 26 | 22 | 7 | 0 | 29 | 30 | 448 | 0 |
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
 
