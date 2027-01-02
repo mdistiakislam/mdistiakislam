@@ -47,9 +47,9 @@ I'm **Md Istiak Islam**, an **IT Support Specialist at JBDIT** (since **17 Febru
 - 💬 **Ask me about:** IT Support, CRM, administration, online safety and practical everyday tools
 <!-- BLOG-LATEST-START -->
 - 📝 **Latest on the blog:**
-  - [NEIR অবৈধ ফোন শনাক্তকরণ: চলতি ফোন অটো রেজিস্টার, নতুন ফোনে সতর্কতা](https://istiakblog.vercel.app/) — Jan 1, 2027
-  - [Syncfusion ওয়ার্কফ্লো ডিজাইনার: ওয়েব অ্যাপে ছবিতে কাজের ধাপ সাজানোর নতুন টুল](https://istiakblog.vercel.app/) — Dec 31, 2026
-  - [অ্যান্ড্রয়েডে পোস্ট-কোয়ান্টাম নিরাপত্তা: Android ১২ থেকে নিজে নিজেই চালু হবে](https://istiakblog.vercel.app/) — Dec 31, 2026
+  - [iQOO 16s: ৭,৬৫০mAh ব্যাটারি, ৭ বছরের সিকিউরিটি আপডেট, বাংলাদেশে দাম কবে জানা যাবে](https://istiakblog.vercel.app/) — Jan 2, 2027
+  - [সিকিউরিটি আপডেট শেষ ২০২৭ সালে কোন ফোনের, নিজেরটা যাচাই করুন](https://istiakblog.vercel.app/) — Jan 1, 2027
+  - [Gmail-এর নতুন Settings: ছয়টি ভাগে সব অপশন, কিছুই বাদ যায়নি](https://istiakblog.vercel.app/) — Jan 1, 2027
 <!-- BLOG-LATEST-END -->
 
 <a href="#"><img src="divider.svg" alt="" width="100%" /></a>
@@ -113,8 +113,8 @@ My 20+ public repositories are built mainly with **HTML, TypeScript and JavaScri
 
 | Stat | Value |
 | --- | --- |
-| **Total Contributions** | **650** (Dec 28, 2025 - Jan 1, 2027) — 65 active days, best day 87 on Dec 7 |
-| **Current Streak** | **0 days** (Jan 1) |
+| **Total Contributions** | **650** (Dec 28, 2025 - Jan 2, 2027) — 65 active days, best day 87 on Dec 7 |
+| **Current Streak** | **0 days** (Jan 2) |
 | **Longest Streak** | **13 days** |
 | **Public Repositories** | **22** |
 | **Followers / Following** | **1 / 1** |
